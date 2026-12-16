@@ -13,3 +13,10 @@
 - **Failed Paths:** GitHub CLI is unavailable; model download from the interrupted session is incomplete.
 - **Final Solution:** Preserve the existing main history and publish the source/documentation through Git.
 - **Unresolved:** Complete and verify model download before creating split model release assets; runtime benchmarks remain pending.
+
+## Session Handoff — Credential session recovery
+
+- **Goal:** Complete the authorized GitHub push using cached credentials.
+- **Failed Paths:** The tool process lacked the desktop D-Bus/display session; cache-only fallback and SSH were unnecessary alternatives.
+- **Final Solution:** Passed the existing user-session D-Bus address, XDG runtime directory and display to Git Credential Manager without modifying global configuration or exposing credentials. Commit 377af93 was pushed successfully.
+- **Unresolved:** Model download, runtime validation and split release assets remain pending; this push publishes source and documentation only.
