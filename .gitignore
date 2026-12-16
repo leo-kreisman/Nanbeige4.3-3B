@@ -1,0 +1,6 @@
+vendor/
+models/
+build/
+__pycache__/
+results/*.log
+results/*.tmp

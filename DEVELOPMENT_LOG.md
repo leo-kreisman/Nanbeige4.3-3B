@@ -1,0 +1,15 @@
+# Development log
+
+## Session Handoff — 2026-12-16
+
+- **Goal:** Prepare Nanbeige4.3-3B GGUF/native deployment structure for an 8 GB allowance and research runtime acceleration.
+- **Failed Paths:** Download and clean upstream clone were interrupted by a server restart. The existing llama.cpp-fresh checkout has unrelated modifications and was deliberately not changed. No model inference benchmark completed.
+- **Final Solution:** Added native build/download/provenance/conversion/serve/benchmark helper and detailed deployment research. Use official QAD/RL-QAT GGUFs, native nanbeige architecture and explicit cache settings. Documented unsupported runtime candidates and separate DFlash2 integration requirements.
+- **Unresolved:** Finish clean checkout/download, compile, validate helper commands against that exact revision, run correctness and memory/performance matrix, and upload after the destination GitHub repository is supplied. No custom kernel conversion or measured speedup is claimed.
+
+## Session Handoff — GitHub publication
+
+- **Goal:** Publish the prepared deployment package to leo-kreisman/Nanbeige4.3-3B.
+- **Failed Paths:** GitHub CLI is unavailable; model download from the interrupted session is incomplete.
+- **Final Solution:** Preserve the existing main history and publish the source/documentation through Git.
+- **Unresolved:** Complete and verify model download before creating split model release assets; runtime benchmarks remain pending.
