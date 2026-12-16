@@ -20,3 +20,10 @@
 - **Failed Paths:** The tool process lacked the desktop D-Bus/display session; cache-only fallback and SSH were unnecessary alternatives.
 - **Final Solution:** Passed the existing user-session D-Bus address, XDG runtime directory and display to Git Credential Manager without modifying global configuration or exposing credentials. Commit 377af93 was pushed successfully.
 - **Unresolved:** Model download, runtime validation and split release assets remain pending; this push publishes source and documentation only.
+
+## Session Handoff — Model release publication
+
+- **Goal:** Publish actual official Q4 and Q8 model weights as split release assets.
+- **Failed Paths:** Publisher repositories did not include LICENSE files; an external license fetch stalled. Used the standard Apache-2.0 license text and preserved the original model card. Parallel Q8 downloading reduced upload bandwidth; serialized transfers.
+- **Final Solution:** Q4 official SHA256 verified; six parts reconstructed locally with identical hash. All 12 release assets uploaded and release published at nanbeige4.3-3b-q4-k-m-v1. Added reproducible publisher.
+- **Unresolved:** Q8 pipeline is running; confirm its release and reconstruction before claiming completion. Runtime benchmarks remain unmeasured.

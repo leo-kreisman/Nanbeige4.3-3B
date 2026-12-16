@@ -6,7 +6,7 @@ Reproducible deployment workspace for macOS Apple Silicon and Linux/Windows PCs.
 
 Use the **official Q4_K_M GGUF**, native llama.cpp, one request slot, Flash Attention, Q8 KV cache and a 16K context. Compare Q6_K and the trained Q5_1 KV targets after establishing correctness. No SSD weight offloading is needed for this small model when it fits the memory allowance.
 
-This workspace is prepared for a future GitHub repository. No remote is configured and no release has been uploaded. Downloads and source checkout were interrupted; no inference performance is claimed yet.
+The official Q4_K_M weights are available in the [verified model release](https://github.com/leo-kreisman/Nanbeige4.3-3B/releases/tag/nanbeige4.3-3b-q4-k-m-v1), split into six byte chunks with SHA256 and reconstruction instructions. Runtime performance validation remains pending.
 
 See [research and implementation guide](docs/DEPLOYMENT.md). Run `python3 scripts/deploy.py --help` for commands. Python 3.10+, Git, CMake and a C++ compiler are required. CUDA builds additionally require the CUDA toolkit; Windows commands should run in WSL2 until native Windows packaging is tested.
 
