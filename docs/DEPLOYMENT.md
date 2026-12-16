@@ -60,3 +60,7 @@ Reject crashes, malformed tool calls, incorrect loop handling, sustained swap or
 ## Release preparation
 
 Commit source and documentation without models/vendor/build caches. Package the official model separately with its original Apache-2.0 license and notices, SHA256, pinned publisher revision, runtime revision, platform and measured results. If splitting release assets, hash both each part and the reconstructed GGUF; verify reconstruction before publishing. Upload remains pending the destination repository URL. Do not redistribute an unverified partial download.
+
+## Published Q8 memory profiles
+
+The Q8_0 artifact is 4,434,786,912 bytes (approximately 4.13 GiB). With 32K Q8_0/Q8_0 KV, theoretical weight plus KV payload is approximately 7.05 GiB before other buffers. Start with `python3 scripts/deploy.py serve --quant Q8_0 --context 16384 --kv q8_0`. Trial `--context 32768` only after checking allocation and swap. Q4_K_M at 32K is approximately 5.52 GiB with Q8 KV or 4.66 GiB with Q5_1 KV before buffers. These are estimates, not measured total allocations. An 8 GB decimal cap is 7.45 GiB. A dedicated 8 GB VRAM budget and an 8 GB unified-memory inference allowance are different constraints. No 70 tokens/s result is claimed for these profiles.

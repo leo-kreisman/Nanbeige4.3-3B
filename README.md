@@ -26,3 +26,10 @@ On NVIDIA PCs replace `metal` with `cuda`; `cpu` is also supported. `build` writ
 The compiled C/C++ llama.cpp executable directly consumes GGUF weights without a Python inference framework. This is the supplied native execution path. It is not a new standalone kernel implementation or a promise of additional speed from repacking weights. The official QAD/RL-QAT artifacts should remain intact.
 
 For an independently converted BF16 GGUF use the conversion command described in the guide. Re-quantizing ordinary BF16 does **not** reproduce the official sensitivity-aware QAD/RL-QAT checkpoint.
+
+## Model releases
+
+- [Q4_K_M: six parts, verified reconstruction](https://github.com/leo-kreisman/Nanbeige4.3-3B/releases/tag/nanbeige4.3-3b-q4-k-m-v1)
+- [Q8_0: nine parts, verified reconstruction](https://github.com/leo-kreisman/Nanbeige4.3-3B/releases/tag/nanbeige4.3-3b-q8-0-v1)
+
+Download every numbered part plus manifest.json and reconstruct.py from the chosen release, then run the reconstruction helper. Q8 release instructions include Q8 KV with 16K initially and a measured 32K trial. See docs/DEPLOYMENT.md for the memory table and launch profiles. These are official unchanged GGUF weights for llama.cpp.

@@ -27,3 +27,10 @@
 - **Failed Paths:** Publisher repositories did not include LICENSE files; an external license fetch stalled. Used the standard Apache-2.0 license text and preserved the original model card. Parallel Q8 downloading reduced upload bandwidth; serialized transfers.
 - **Final Solution:** Q4 official SHA256 verified; six parts reconstructed locally with identical hash. All 12 release assets uploaded and release published at nanbeige4.3-3b-q4-k-m-v1. Added reproducible publisher.
 - **Unresolved:** Q8 pipeline is running; confirm its release and reconstruction before claiming completion. Runtime benchmarks remain unmeasured.
+
+## Session Handoff — Both model releases complete
+
+- **Goal:** Publish Q8 after Q4 with explicit Q8 cache and 16K/32K instructions.
+- **Failed Paths:** Xet downloads were slow; switched Q8 to direct HTTP.
+- **Final Solution:** Published Q4 (2,793,675,360 bytes, six parts) and Q8 (4,434,786,912 bytes, nine parts). Verified official whole-file SHA256, per-part hashes and local reconstruction for both. GitHub API confirmed all asset sizes before publishing each draft. Included cross-platform reconstruction helper, manifest, checksum list, original model card and Apache-2.0 license. Updated deployment guide and release links.
+- **Unresolved:** Runtime throughput and actual memory-fit measurements remain pending; no speed guarantee or 32K-under-8GB claim is made.
