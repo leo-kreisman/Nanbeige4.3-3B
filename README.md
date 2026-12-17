@@ -33,3 +33,7 @@ For an independently converted BF16 GGUF use the conversion command described in
 - [Q8_0: nine parts, verified reconstruction](https://github.com/leo-kreisman/Nanbeige4.3-3B/releases/tag/nanbeige4.3-3b-q8-0-v1)
 
 Download every numbered part plus manifest.json and reconstruct.py from the chosen release, then run the reconstruction helper. Q8 release instructions include Q8 KV with 16K initially and a measured 32K trial. See docs/DEPLOYMENT.md for the memory table and launch profiles. These are official unchanged GGUF weights for llama.cpp.
+
+## DFlash2 speculative decoding drafter
+
+The official Q4_K_M DFlash2 GGUF is mirrored as a single release asset. See [DFLASH2 deployment and validation](docs/DFLASH2.md) for download verification, compatible llama.cpp versions, launch commands and an 8 GB memory test procedure.
