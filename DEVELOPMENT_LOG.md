@@ -50,3 +50,5 @@
 - **Failed Paths:** Official Nanbeige GGUF metadata contains no Q3 files. IQ4_XS at 2.38 GB is not Q3, so it was not substituted.
 - **Final Solution:** Selected ngquocvinh Q3_K_L, 2307783584 bytes, pinned revision 9e2f08cf754a4bfee57768c5020596e693875787, SHA256 77bada760de9a5520947e37f5bdb8845d8fae7a6cccd6fd308f0cf1d0e6808de. Its publisher reports higher top-1 agreement than the other compared sub-2.4 GB Q3 variants. Added a release publisher with 512 MiB target chunks and the full official Q4_K_M DFlash2 drafter, both checked against upstream LFS hashes. English documentation distinguishes community quantization from official QAD/QAT and includes reconstruction and validation procedures.
 - **Unresolved:** No independent coding benchmark, draft acceptance test, Mac throughput measurement or 8 GB runtime-fit claim is established by mirroring these files.
+
+- **Publication verification:** Release nanbeige4.3-3b-q3-k-l-dflash2-v1 published successfully with 13 assets. Local reconstruction passed the full-file SHA256 check. Public unauthenticated release and range-download checks confirmed access to the target first part and complete drafter.
