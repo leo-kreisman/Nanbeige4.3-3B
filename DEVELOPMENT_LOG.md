@@ -42,3 +42,11 @@
 - **Failed Paths:** Earlier sandboxed requests failed DNS resolution before authentication. After network permission changed, git ls-remote succeeded. A documentation-generation JavaScript syntax error was corrected using apply_patch.
 - **Final Solution:** Added scripts/publish_drafter.py and docs/DFLASH2.md. Downloaded 513918176 bytes from official revision 45d094369a6b9a069431a3b2dd83dcb8bd4d32fc; verified SHA256 f6973fb3f00262bf5af11c53a8883038ceecdef25dcd275970edb272fdd00b85 and GGUF magic. Publisher uses cached Git credentials and publishes one GGUF plus provenance, license and English deployment instructions.
 - **Unresolved:** Inference speed, acceptance and memory fit must be measured on the deployment machine; publication is not a performance benchmark.
+
+
+## Session Handoff — 2026-12-18 — Q3 plus DFlash2 bundle
+
+- **Goal:** Mirror a quality-oriented Q3 target near 2.4 GB together with the official DFlash2 drafter.
+- **Failed Paths:** Official Nanbeige GGUF metadata contains no Q3 files. IQ4_XS at 2.38 GB is not Q3, so it was not substituted.
+- **Final Solution:** Selected ngquocvinh Q3_K_L, 2307783584 bytes, pinned revision 9e2f08cf754a4bfee57768c5020596e693875787, SHA256 77bada760de9a5520947e37f5bdb8845d8fae7a6cccd6fd308f0cf1d0e6808de. Its publisher reports higher top-1 agreement than the other compared sub-2.4 GB Q3 variants. Added a release publisher with 512 MiB target chunks and the full official Q4_K_M DFlash2 drafter, both checked against upstream LFS hashes. English documentation distinguishes community quantization from official QAD/QAT and includes reconstruction and validation procedures.
+- **Unresolved:** No independent coding benchmark, draft acceptance test, Mac throughput measurement or 8 GB runtime-fit claim is established by mirroring these files.

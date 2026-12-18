@@ -37,3 +37,7 @@ Download every numbered part plus manifest.json and reconstruct.py from the chos
 ## DFlash2 speculative decoding drafter
 
 The official Q4_K_M DFlash2 GGUF is mirrored as a single release asset. See [DFLASH2 deployment and validation](docs/DFLASH2.md) for download verification, compatible llama.cpp versions, launch commands and an 8 GB memory test procedure.
+
+## Q3 target bundled with DFlash2
+
+[Q3_K_L + DFlash2 deployment](docs/Q3-DFLASH2.md) documents the 2.31 GB community target, official 514 MB drafter, release downloads, reconstruction and memory validation. Model files are release assets and are not downloaded by git pull.
