@@ -1,0 +1,380 @@
+{
+  "scope": "Real sequential code generation with external deterministic task registration, coverage acknowledgement and test execution. Not autonomous OMP orchestration. Linux RSS plus per-process NVIDIA allocation sampled every 0.5s; not a cgroup hard cap or Mac measurement. Verification child processes and OS page cache are excluded.",
+  "stages": [
+    {
+      "task": "money",
+      "passed": true,
+      "attempts": [
+        {
+          "passed": true,
+          "rolled": false,
+          "input_tokens": 348,
+          "usage": {
+            "completion_tokens": 78,
+            "prompt_tokens": 348,
+            "total_tokens": 426,
+            "prompt_tokens_details": {
+              "cached_tokens": 10
+            }
+          },
+          "seconds": 1.2503495510027278,
+          "feedback": ""
+        }
+      ]
+    },
+    {
+      "task": "negative",
+      "passed": true,
+      "attempts": [
+        {
+          "passed": false,
+          "rolled": true,
+          "input_tokens": 391,
+          "usage": {
+            "completion_tokens": 99,
+            "prompt_tokens": 391,
+            "total_tokens": 490,
+            "prompt_tokens_details": {
+              "cached_tokens": 68
+            }
+          },
+          "seconds": 1.4897456469770987,
+          "feedback": "Traceback (most recent call last):\n  File \"/tmp/intent-sequential-jj9enclm/verify.py\", line 6, in <module>\n    assert m.cents('1.235')==124; assert m.cents('0.10')==10\n  File \"/tmp/intent-sequential-jj9enclm/invoice.py\", line 5, in cents\n    if text < 0:\nTypeError: '<' not supported between instances of 'str' and 'int'\n"
+        },
+        {
+          "passed": true,
+          "rolled": true,
+          "input_tokens": 534,
+          "usage": {
+            "completion_tokens": 286,
+            "prompt_tokens": 534,
+            "total_tokens": 820,
+            "prompt_tokens_details": {
+              "cached_tokens": 341
+            }
+          },
+          "seconds": 4.058336147980299,
+          "feedback": ""
+        }
+      ]
+    },
+    {
+      "task": "finite",
+      "passed": true,
+      "attempts": [
+        {
+          "passed": true,
+          "rolled": true,
+          "input_tokens": 444,
+          "usage": {
+            "completion_tokens": 160,
+            "prompt_tokens": 444,
+            "total_tokens": 604,
+            "prompt_tokens_details": {
+              "cached_tokens": 68
+            }
+          },
+          "seconds": 2.377739465999184,
+          "feedback": ""
+        }
+      ]
+    },
+    {
+      "task": "subtotal",
+      "passed": true,
+      "attempts": [
+        {
+          "passed": true,
+          "rolled": true,
+          "input_tokens": 532,
+          "usage": {
+            "completion_tokens": 232,
+            "prompt_tokens": 532,
+            "total_tokens": 764,
+            "prompt_tokens_details": {
+              "cached_tokens": 68
+            }
+          },
+          "seconds": 3.3994701729970984,
+          "feedback": ""
+        }
+      ]
+    },
+    {
+      "task": "validation",
+      "passed": true,
+      "attempts": [
+        {
+          "passed": true,
+          "rolled": true,
+          "input_tokens": 628,
+          "usage": {
+            "completion_tokens": 354,
+            "prompt_tokens": 628,
+            "total_tokens": 982,
+            "prompt_tokens_details": {
+              "cached_tokens": 68
+            }
+          },
+          "seconds": 5.200784151995322,
+          "feedback": ""
+        }
+      ]
+    },
+    {
+      "task": "discount",
+      "passed": true,
+      "attempts": [
+        {
+          "passed": true,
+          "rolled": true,
+          "input_tokens": 847,
+          "usage": {
+            "completion_tokens": 245,
+            "prompt_tokens": 847,
+            "total_tokens": 1092,
+            "prompt_tokens_details": {
+              "cached_tokens": 68
+            }
+          },
+          "seconds": 3.783269278006628,
+          "feedback": ""
+        }
+      ]
+    },
+    {
+      "task": "tax",
+      "passed": true,
+      "attempts": [
+        {
+          "passed": true,
+          "rolled": true,
+          "input_tokens": 1035,
+          "usage": {
+            "completion_tokens": 209,
+            "prompt_tokens": 1035,
+            "total_tokens": 1244,
+            "prompt_tokens_details": {
+              "cached_tokens": 69
+            }
+          },
+          "seconds": 3.3618148080131505,
+          "feedback": ""
+        }
+      ]
+    },
+    {
+      "task": "invoice",
+      "passed": true,
+      "attempts": [
+        {
+          "passed": true,
+          "rolled": true,
+          "input_tokens": 1274,
+          "usage": {
+            "completion_tokens": 980,
+            "prompt_tokens": 1274,
+            "total_tokens": 2254,
+            "prompt_tokens_details": {
+              "cached_tokens": 68
+            }
+          },
+          "seconds": 14.922216431994457,
+          "feedback": ""
+        }
+      ]
+    },
+    {
+      "task": "currency",
+      "passed": true,
+      "attempts": [
+        {
+          "passed": true,
+          "rolled": true,
+          "input_tokens": 1423,
+          "usage": {
+            "completion_tokens": 974,
+            "prompt_tokens": 1423,
+            "total_tokens": 2397,
+            "prompt_tokens_details": {
+              "cached_tokens": 68
+            }
+          },
+          "seconds": 15.031846747006057,
+          "feedback": ""
+        }
+      ]
+    },
+    {
+      "task": "format",
+      "passed": true,
+      "attempts": [
+        {
+          "passed": true,
+          "rolled": true,
+          "input_tokens": 1427,
+          "usage": {
+            "completion_tokens": 119,
+            "prompt_tokens": 1427,
+            "total_tokens": 1546,
+            "prompt_tokens_details": {
+              "cached_tokens": 68
+            }
+          },
+          "seconds": 2.265534337988356,
+          "feedback": ""
+        }
+      ]
+    },
+    {
+      "task": "merge",
+      "passed": true,
+      "attempts": [
+        {
+          "passed": true,
+          "rolled": true,
+          "input_tokens": 1592,
+          "usage": {
+            "completion_tokens": 176,
+            "prompt_tokens": 1592,
+            "total_tokens": 1768,
+            "prompt_tokens_details": {
+              "cached_tokens": 68
+            }
+          },
+          "seconds": 3.127018578001298,
+          "feedback": ""
+        }
+      ]
+    },
+    {
+      "task": "final",
+      "passed": false,
+      "attempts": [
+        {
+          "passed": false,
+          "rolled": true,
+          "input_tokens": 1720,
+          "usage": {
+            "completion_tokens": 1259,
+            "prompt_tokens": 1720,
+            "total_tokens": 2979,
+            "prompt_tokens_details": {
+              "cached_tokens": 68
+            }
+          },
+          "seconds": 19.768365391995758,
+          "feedback": "Traceback (most recent call last):\n  File \"/tmp/intent-sequential-jj9enclm/verify.py\", line 20, in <module>\n    reject(lambda:m.subtotal([None]));reject(lambda:m.subtotal([{}]));assert m.invoice([])['currency']=='EUR';assert m.format_money(m.invoice([])['total'])=='0.00'\n  File \"/tmp/intent-sequential-jj9enclm/verify.py\", line 3, in reject\n    try:f()\n  File \"/tmp/intent-sequential-jj9enclm/verify.py\", line 20, in <lambda>\n    reject(lambda:m.subtotal([None]));reject(lambda:m.subtotal([{}]));assert m.invoice([])['currency']=='EUR';assert m.format_money(m.invoice([])['total'])=='0.00'\n  File \"/tmp/intent-sequential-jj9enclm/invoice.py\", line 21, in subtotal\n    quantity = line['quantity']\nKeyError: 'quantity'\n"
+        },
+        {
+          "passed": false,
+          "rolled": true,
+          "input_tokens": 1998,
+          "usage": {
+            "completion_tokens": 1259,
+            "prompt_tokens": 1998,
+            "total_tokens": 3257,
+            "prompt_tokens_details": {
+              "cached_tokens": 664
+            }
+          },
+          "seconds": 19.977889600995695,
+          "feedback": "Traceback (most recent call last):\n  File \"/tmp/intent-sequential-jj9enclm/verify.py\", line 20, in <module>\n    reject(lambda:m.subtotal([None]));reject(lambda:m.subtotal([{}]));assert m.invoice([])['currency']=='EUR';assert m.format_money(m.invoice([])['total'])=='0.00'\n  File \"/tmp/intent-sequential-jj9enclm/verify.py\", line 3, in reject\n    try:f()\n  File \"/tmp/intent-sequential-jj9enclm/verify.py\", line 20, in <lambda>\n    reject(lambda:m.subtotal([None]));reject(lambda:m.subtotal([{}]));assert m.invoice([])['currency']=='EUR';assert m.format_money(m.invoice([])['total'])=='0.00'\n  File \"/tmp/intent-sequential-jj9enclm/invoice.py\", line 21, in subtotal\n    quantity = line['quantity']\nKeyError: 'quantity'\n"
+        },
+        {
+          "passed": false,
+          "rolled": true,
+          "input_tokens": 1998,
+          "usage": {
+            "completion_tokens": 1259,
+            "prompt_tokens": 1998,
+            "total_tokens": 3257,
+            "prompt_tokens_details": {
+              "cached_tokens": 1997
+            }
+          },
+          "seconds": 19.42503641100484,
+          "feedback": "Traceback (most recent call last):\n  File \"/tmp/intent-sequential-jj9enclm/verify.py\", line 20, in <module>\n    reject(lambda:m.subtotal([None]));reject(lambda:m.subtotal([{}]));assert m.invoice([])['currency']=='EUR';assert m.format_money(m.invoice([])['total'])=='0.00'\n  File \"/tmp/intent-sequential-jj9enclm/verify.py\", line 3, in reject\n    try:f()\n  File \"/tmp/intent-sequential-jj9enclm/verify.py\", line 20, in <lambda>\n    reject(lambda:m.subtotal([None]));reject(lambda:m.subtotal([{}]));assert m.invoice([])['currency']=='EUR';assert m.format_money(m.invoice([])['total'])=='0.00'\n  File \"/tmp/intent-sequential-jj9enclm/invoice.py\", line 21, in subtotal\n    quantity = line['quantity']\nKeyError: 'quantity'\n"
+        }
+      ]
+    }
+  ],
+  "final_state": {
+    "goal": {
+      "constraints": [
+        "Preserve completed functionality",
+        "Use only Python standard library",
+        "EUR is the only currency; USD is superseded"
+      ],
+      "objective": "Build and maintain the invoice Python library",
+      "success": [
+        "All cumulative acceptance tests pass"
+      ]
+    },
+    "active": [
+      {
+        "id": "final",
+        "revision": 2,
+        "status": "in_progress",
+        "title": "Harden without changing the API: subtotal rejects non-dictionaries and missing fields with ValueError. Preserve every earlier function, EUR-only invoice, formatting and merging.",
+        "criteria": [
+          "cumulative-tests"
+        ],
+        "deps": [
+          "merge"
+        ],
+        "next_action": "Harden without changing the API: subtotal rejects non-dictionaries and missing fields with ValueError. Preserve every earlier function, EUR-only invoice, formatting and merging."
+      }
+    ],
+    "ready": [],
+    "recent_receipts": [
+      {
+        "id": "format",
+        "status": "completed",
+        "revision": 3
+      },
+      {
+        "id": "invoice",
+        "status": "completed",
+        "revision": 3
+      },
+      {
+        "id": "merge",
+        "status": "completed",
+        "revision": 3
+      },
+      {
+        "id": "money",
+        "status": "completed",
+        "revision": 3
+      },
+      {
+        "id": "negative",
+        "status": "completed",
+        "revision": 3
+      },
+      {
+        "id": "subtotal",
+        "status": "completed",
+        "revision": 3
+      },
+      {
+        "id": "tax",
+        "status": "completed",
+        "revision": 3
+      },
+      {
+        "id": "validation",
+        "status": "completed",
+        "revision": 3
+      }
+    ],
+    "historical_receipt_count": 11
+  },
+  "history_events": 104,
+  "memory_samples": 235,
+  "peak_combined_bytes": 8564006912,
+  "memory_violations": [],
+  "monitor_errors": [],
+  "passed": false
+}

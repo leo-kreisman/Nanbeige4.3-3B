@@ -6,3 +6,5 @@ results/*.log
 results/*.tmp
 
 release/
+
+.intent-memory/

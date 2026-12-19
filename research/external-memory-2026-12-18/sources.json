@@ -1,0 +1,92 @@
+{
+  "date": "2026-12-18",
+  "sources": [
+    {
+      "url": "https://github.com/Martian-Engineering/lossless-claw",
+      "sha256": "a7aee6cf6d6da250b379ed89ad1e9f92ab0f08b73ff939eced74fff869d2d9ae"
+    },
+    {
+      "url": "https://github.com/vectorize-io/hindsight",
+      "sha256": "333dad6b57f1a6eb4f7489fe8ac0e575901d62e99435b258d85c8aa985c82081"
+    },
+    {
+      "url": "https://github.com/chopratejas/headroom",
+      "sha256": "8b53b9a1403c7083a33c1890f28fd957e58daa907d68a214ff5c87f88aa55d7c"
+    },
+    {
+      "url": "https://arxiv.org/abs/2310.08560",
+      "sha256": "b0d6689aec55df2f07477a1e7ffe2a0be58e990ad3714c0411386e5f1ca6d4a1"
+    },
+    {
+      "url": "https://arxiv.org/abs/2512.12818",
+      "sha256": "8db8fd162f6ae6905fc8e230d87a607ad70970184258680b00e771cf75c30722"
+    },
+    {
+      "url": "https://github.com/xiaowu0162/LongMemEval",
+      "sha256": "3cffb896a3ff783fdc1b071624bd8e1d0ee944e034a65aac213696221d5329b0"
+    },
+    {
+      "url": "https://github.com/doobidoo/mcp-memory-service",
+      "sha256": "72fd2875cc6645d5cf3f93623bb30c14563f0e26056a14022d0fd94e3e54ec54"
+    },
+    {
+      "url": "https://github.com/doobidoo/mcp-memory-service/blob/main/docs/BENCHMARKS.md",
+      "sha256": "44efb3d70839ebc2dc97016fec54ff0d32b41104a39a0f3fbb8346d2975eec01"
+    },
+    {
+      "url": "https://github.com/xiaowu0162/LongMemEval-V2",
+      "sha256": "00291188a87fd4604f1cf3a1845bf5dc56a17a11b4fd3f27c7a2bed8d31d83de"
+    },
+    {
+      "url": "https://github.com/search?q=%22memory-keeper%22&type=repositories",
+      "sha256": "1deb7b225ac53936a0e3d69cb6e78c5d8c5c4dd3871e81338d782929e7f18f0c"
+    },
+    {
+      "url": "https://github.com/search?q=%22LCM%22+%22MCP%22&type=repositories",
+      "sha256": "13adaa40730be5d402c1e29c49b97edcd76c8af4b4060d0d4770b57ab638ae55"
+    },
+    {
+      "url": "https://benchmarks.hindsight.ai/",
+      "sha256": "8ebf89a8b7fdc0dffdcc752d2ad54162fb1b93f0c7df852bb45fb14a2f00942c"
+    },
+    {
+      "url": "https://docs.headroomlabs.ai/docs/limitations",
+      "sha256": "d6036aa77bd20568291d623cbbbc186f71542130ea299c95f62682ab98f5ba1c"
+    },
+    {
+      "url": "https://github.com/mkreyman/mcp-memory-keeper",
+      "sha256": "491ecca685fc96cfd492c30ba3f2ac0e60afdc08315ed80bab641084e4126faa"
+    },
+    {
+      "url": "https://github.com/mksglu/context-mode",
+      "sha256": "2ab6ace902dbb40fa89671d207ae13879e31ae8cd27599e50811e6e59fa6cc7e"
+    },
+    {
+      "url": "https://arxiv.org/abs/2508.21433",
+      "sha256": "9938f1080385f422bc8b94f70c9bc9f9c1f6c01ded53c2d5ecc2bac201a21f45"
+    },
+    {
+      "url": "https://github.com/steveyegge/beads",
+      "sha256": "58381e655a86e45c33474e62aef7e9e90edf77cfc19d9691c94e981e2252cecc"
+    },
+    {
+      "url": "https://github.com/Dicklesworthstone/beads_rust",
+      "sha256": "43a3fdeab2922b1c46f3c534ab0db0a6ef66be3273b6b436cd365ab7f8ad2229"
+    },
+    {
+      "url": "https://github.com/ggml-org/llama.cpp/blob/master/tools/server/README.md",
+      "sha256": "604988ee4c2e2db96a35e028d606bf429d3ca4e480c8dbaf75b1a7830d4759ff"
+    },
+    {
+      "url": "https://raw.githubusercontent.com/ggml-org/llama.cpp/master/tools/server/README.md",
+      "sha256": "4dc779d4539d39229a9b6136a10f07c4a0ec070cee3a86dcd3789e43d9983148"
+    }
+  ],
+  "pins": {
+    "contextMode": "7bafae02b107cc03320e7e0d94106992550e0b93",
+    "memoryKeeper": "4f33fb6e79fb787e555d06feb91c2c5a3de26df3",
+    "beadsRustMain": "02ba6475613b20ec86c72e43c3dc249b3a7aca20",
+    "beadsRustTestedRelease": "0.7.6",
+    "OMPTested": "17.3.5"
+  }
+}

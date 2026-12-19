@@ -1,0 +1,3 @@
+{"task": "money", "passed": true, "attempts": 1, "tokens": 348}
+{"task": "negative", "passed": false, "attempts": 3, "tokens": 582}
+{"passed": false, "report": "/home/scribe/Projects/Nanbeige4.3-3B/research/external-memory-2026-12-18/nanbeige-sequential.json"}

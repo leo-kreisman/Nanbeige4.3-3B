@@ -1,0 +1,5 @@
+{
+  "status": "interrupted_for_configuration_fix",
+  "reason": "A 4096-token retry produced reasoning only and no final code. Add the documented server reasoning budget to reserve output capacity.",
+  "progress": "{\"task\": \"money\", \"passed\": true, \"attempts\": 1, \"tokens\": 354}\n{\"task\": \"negative\", \"passed\": true, \"attempts\": 1, \"tokens\": 397}\n"
+}

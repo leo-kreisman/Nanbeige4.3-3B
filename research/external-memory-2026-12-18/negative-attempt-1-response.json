@@ -1,0 +1,4 @@
+{
+  "role": "assistant",
+  "content": "```python\nfrom decimal import Decimal, ROUND_HALF_UP\n\ndef cents(text):\n    \"\"\"Convert a decimal string to integer cents using Decimal and ROUND_HALF_UP.\n\n    Raises:\n        ValueError: If the input amount is negative.\n    \"\"\"\n    amount = Decimal(text)\n    if amount < 0:\n        raise ValueError(\"Cannot convert negative amounts to cents\")\n    return int((amount * 100).quantize(Decimal('1'), rounding=ROUND_HALF_UP))\n```\n\n**Verification against the reported failure:** The change adds an explicit check that rejects negative amounts by raising `ValueError`, satisfying the requirement *\"cents must reject negative amounts with ValueError.\"* For non-negative inputs, behavior remains unchanged (Decimal conversion with `ROUND_HALF_UP` applied to cents). Only the standard library (`decimal`) is used, preserving the completed functionality and constraints."
+}

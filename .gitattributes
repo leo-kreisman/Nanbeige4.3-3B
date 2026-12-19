@@ -1,0 +1,3 @@
+
+# Preserve unified-diff context markers in captured backend provenance.
+tools/intent_memory/provenance/*.patch -whitespace

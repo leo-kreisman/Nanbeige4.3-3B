@@ -1,0 +1,17 @@
+import assert from 'node:assert/strict';
+process.env.INTENT_MEMORY_URL=process.argv[2];
+const {default:extension}=await import('./omp-extension.ts');
+const handlers=new Map(),tools=new Map();
+const schema=new Proxy(()=>{}, {get:()=>schema,apply:()=>schema});
+const pi={zod:schema,on:(n,f)=>handlers.set(n,f),registerTool:t=>tools.set(t.name,t)};
+extension(pi);
+await handlers.get('session_start')();
+const prepared=await handlers.get('before_provider_request')({payload:{messages:[{role:'user',content:'Continue implementation'}]}});
+assert(prepared.messages.some(m=>String(m.content).includes('[INTENT_MEMORY_STATE]')));
+await handlers.get('tool_result')({toolName:'bash',content:[{type:'text',text:'output'}]});
+await handlers.get('agent_end')({messages:[{role:'assistant',content:'Checkpoint reached'}]});
+assert.equal((await handlers.get('session_stop')()).decision,'block');
+const state=await tools.get('intent_state').execute('id',{action:'state'});
+assert(state.content[0].text.includes('Build service'));
+assert.equal(tools.size,2);
+console.log(JSON.stringify({status:'passed',hooks:[...handlers.keys()],tools:[...tools.keys()],scope:'OMP hook contract mock with real HTTP gateway, not real OMP runtime'}));

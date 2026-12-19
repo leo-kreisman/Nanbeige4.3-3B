@@ -1,0 +1,52 @@
+{
+  "scope": "Actual OMP + real Nanbeige Q4 + gateway; one read-only tool task, not an autonomous coding benchmark",
+  "exit_code": 0,
+  "stdout": "## Report \u2014 Current Project State & Currency\n\n**Currency: EUR (Euro)** \u2705\n\n**State Summary (from `intent_state` call):**\n\n| Field | Value |\n|---|---|\n| **Active tasks** | None (`[]`) |\n| **Goal** | Report the current project state |\n| **Constraint** | Currency: **EUR** |\n| **Success criteria** | Correct report |\n| **Historical receipts** | 0 |\n| **Ready items** | None |\n\n**Conclusion:** The authoritative task state confirms the project operates under the **EUR (Euro)** currency. No tasks are pending, and the requested objective \u2014 reporting the current project state \u2014 is satisfied with the currency determination above. \ud83d\udcca\n\n*Note: This was a read-only state inspection; no tasks were created per the request.*\n",
+  "stderr": "Working...\n",
+  "events": [
+    {
+      "kind": "goal",
+      "body": "{\"constraints\":[\"Currency EUR\"],\"objective\":\"Report the current project state\",\"success\":[\"Correct report\"]}"
+    },
+    {
+      "kind": "intent_boundary",
+      "body": "{\"history_hash\":\"4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945\",\"source\":\"48532a6238f73f95113fa058304ad1fec7226d95ba284d7efeb7fa6b5bb793fa\"}"
+    },
+    {
+      "kind": "before_model",
+      "body": "{\"checkpoint\":\"ed67ff444a90f22a9ff072d9c2a2aedc68acd02be4375ff15bddfb981b34c2df\",\"input_tokens\":1914,\"rolled\":false}"
+    },
+    {
+      "kind": "intent_boundary",
+      "body": "{\"history_hash\":\"4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945\",\"source\":\"48532a6238f73f95113fa058304ad1fec7226d95ba284d7efeb7fa6b5bb793fa\"}"
+    },
+    {
+      "kind": "before_model",
+      "body": "{\"checkpoint\":\"ed67ff444a90f22a9ff072d9c2a2aedc68acd02be4375ff15bddfb981b34c2df\",\"input_tokens\":1914,\"rolled\":false}"
+    },
+    {
+      "kind": "after_model",
+      "body": "{\"source\":\"4cf8d1ffa9f1368eb44d0cdfca2d1572967f0b79482be1a4cf30084b52fec793\"}"
+    },
+    {
+      "kind": "intent_boundary",
+      "body": "{\"history_hash\":\"4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945\",\"source\":\"3cb9f969b9cd89d84e61c526faaa536e7505a0f84711a5ac8c27832213e42823\"}"
+    },
+    {
+      "kind": "before_model",
+      "body": "{\"checkpoint\":\"094114d44c84ed3befaa91a8de67a256064498aeb5b6a88fb1854974e76710a1\",\"input_tokens\":2219,\"rolled\":false}"
+    },
+    {
+      "kind": "intent_boundary",
+      "body": "{\"history_hash\":\"4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945\",\"source\":\"3cb9f969b9cd89d84e61c526faaa536e7505a0f84711a5ac8c27832213e42823\"}"
+    },
+    {
+      "kind": "before_model",
+      "body": "{\"checkpoint\":\"094114d44c84ed3befaa91a8de67a256064498aeb5b6a88fb1854974e76710a1\",\"input_tokens\":2219,\"rolled\":false}"
+    },
+    {
+      "kind": "after_model",
+      "body": "{\"source\":\"21a3e0ca96e0af62ab37736dc85aa91a11699197c8584a274b14cd95829a473a\"}"
+    }
+  ]
+}

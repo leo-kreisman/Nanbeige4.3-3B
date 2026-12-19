@@ -1,0 +1,5 @@
+{
+  "exitCode": 0,
+  "stdout": "",
+  "stderr": "test_budget_fails_closed_and_determinism (__main__.Tests) ... ok\ntest_completion_leaves_active_search (__main__.Tests) ... ok\ntest_completion_needs_evidence (__main__.Tests) ... ok\ntest_no_silent_reopen (__main__.Tests) ... ok\ntest_restart_and_project_isolation (__main__.Tests) ... ok\ntest_stale_writer_rejected (__main__.Tests) ... ok\ntest_superseded_removed (__main__.Tests) ... ok\n\n----------------------------------------------------------------------\nRan 7 tests in 0.095s\n\nOK\n"
+}

@@ -1,0 +1,381 @@
+{
+  "scope": "Real sequential code generation with external deterministic task registration, coverage acknowledgement and test execution. Not autonomous OMP orchestration. Linux RSS plus per-process NVIDIA allocation sampled every 0.5s; not a cgroup hard cap or Mac measurement. Verification child processes and OS page cache are excluded.",
+  "stages": [
+    {
+      "task": "money",
+      "passed": true,
+      "attempts": [
+        {
+          "passed": true,
+          "rolled": false,
+          "input_tokens": 354,
+          "usage": {
+            "completion_tokens": 263,
+            "prompt_tokens": 354,
+            "total_tokens": 617,
+            "prompt_tokens_details": {
+              "cached_tokens": 0
+            }
+          },
+          "seconds": 3.7918465480033774,
+          "feedback": ""
+        }
+      ]
+    },
+    {
+      "task": "negative",
+      "passed": true,
+      "attempts": [
+        {
+          "passed": true,
+          "rolled": true,
+          "input_tokens": 397,
+          "usage": {
+            "completion_tokens": 202,
+            "prompt_tokens": 397,
+            "total_tokens": 599,
+            "prompt_tokens_details": {
+              "cached_tokens": 74
+            }
+          },
+          "seconds": 2.904682377993595,
+          "feedback": ""
+        }
+      ]
+    },
+    {
+      "task": "finite",
+      "passed": true,
+      "attempts": [
+        {
+          "passed": false,
+          "rolled": true,
+          "input_tokens": 469,
+          "usage": {
+            "completion_tokens": 467,
+            "prompt_tokens": 469,
+            "total_tokens": 936,
+            "prompt_tokens_details": {
+              "cached_tokens": 74
+            }
+          },
+          "seconds": 6.671752545022173,
+          "feedback": "Traceback (most recent call last):\n  File \"/tmp/intent-sequential-bqfnit9l/verify.py\", line 9, in <module>\n    for s in ['NaN','Infinity','bad']: reject(lambda:m.cents(s))\n  File \"/tmp/intent-sequential-bqfnit9l/verify.py\", line 3, in reject\n    try:f()\n  File \"/tmp/intent-sequential-bqfnit9l/verify.py\", line 9, in <lambda>\n    for s in ['NaN','Infinity','bad']: reject(lambda:m.cents(s))\n  File \"/tmp/intent-sequential-bqfnit9l/invoice.py\", line 9, in cents\n    amount = Decimal(text)\ndecimal.InvalidOperation: [<class 'decimal.ConversionSyntax'>]\n"
+        },
+        {
+          "passed": true,
+          "rolled": true,
+          "input_tokens": 739,
+          "usage": {
+            "completion_tokens": 1269,
+            "prompt_tokens": 739,
+            "total_tokens": 2008,
+            "prompt_tokens_details": {
+              "cached_tokens": 388
+            }
+          },
+          "seconds": 18.55434867099393,
+          "feedback": ""
+        }
+      ]
+    },
+    {
+      "task": "subtotal",
+      "passed": true,
+      "attempts": [
+        {
+          "passed": true,
+          "rolled": true,
+          "input_tokens": 584,
+          "usage": {
+            "completion_tokens": 77,
+            "prompt_tokens": 584,
+            "total_tokens": 661,
+            "prompt_tokens_details": {
+              "cached_tokens": 74
+            }
+          },
+          "seconds": 1.2172957209986635,
+          "feedback": ""
+        }
+      ]
+    },
+    {
+      "task": "validation",
+      "passed": true,
+      "attempts": [
+        {
+          "passed": true,
+          "rolled": true,
+          "input_tokens": 678,
+          "usage": {
+            "completion_tokens": 459,
+            "prompt_tokens": 678,
+            "total_tokens": 1137,
+            "prompt_tokens_details": {
+              "cached_tokens": 74
+            }
+          },
+          "seconds": 6.702503771986812,
+          "feedback": ""
+        }
+      ]
+    },
+    {
+      "task": "discount",
+      "passed": true,
+      "attempts": [
+        {
+          "passed": false,
+          "rolled": true,
+          "input_tokens": 933,
+          "usage": {
+            "completion_tokens": 322,
+            "prompt_tokens": 933,
+            "total_tokens": 1255,
+            "prompt_tokens_details": {
+              "cached_tokens": 74
+            }
+          },
+          "seconds": 4.874117162020411,
+          "feedback": "Traceback (most recent call last):\n  File \"/tmp/intent-sequential-bqfnit9l/verify.py\", line 15, in <module>\n    assert m.discount(105,1000)==95, f'Expected discounted total 95 for 105 cents at 1000 basis points (10 percent); actual {m.discount(105,1000)}'; assert m.discount(100,10000)==0; reject(lambda:m.discount(100,10001)); reject(lambda:m.discount(True,0))\nAssertionError: Expected discounted total 95 for 105 cents at 1000 basis points (10 percent); actual 11\n"
+        },
+        {
+          "passed": true,
+          "rolled": true,
+          "input_tokens": 1422,
+          "usage": {
+            "completion_tokens": 1320,
+            "prompt_tokens": 1422,
+            "total_tokens": 2742,
+            "prompt_tokens_details": {
+              "cached_tokens": 914
+            }
+          },
+          "seconds": 20.013564123015385,
+          "feedback": ""
+        }
+      ]
+    },
+    {
+      "task": "tax",
+      "passed": true,
+      "attempts": [
+        {
+          "passed": true,
+          "rolled": true,
+          "input_tokens": 1165,
+          "usage": {
+            "completion_tokens": 257,
+            "prompt_tokens": 1165,
+            "total_tokens": 1422,
+            "prompt_tokens_details": {
+              "cached_tokens": 75
+            }
+          },
+          "seconds": 4.041427915013628,
+          "feedback": ""
+        }
+      ]
+    },
+    {
+      "task": "invoice",
+      "passed": true,
+      "attempts": [
+        {
+          "passed": false,
+          "rolled": true,
+          "input_tokens": 1430,
+          "usage": {
+            "completion_tokens": 1167,
+            "prompt_tokens": 1430,
+            "total_tokens": 2597,
+            "prompt_tokens_details": {
+              "cached_tokens": 74
+            }
+          },
+          "seconds": 17.880113380990224,
+          "feedback": "Traceback (most recent call last):\n  File \"/tmp/intent-sequential-bqfnit9l/verify.py\", line 17, in <module>\n    r=m.invoice([{'quantity':1,'unit_cents':105}],1000,1000);assert r=={'currency':'USD','subtotal':105,'discounted':95,'tax':10,'total':105}\n  File \"/tmp/intent-sequential-bqfnit9l/invoice.py\", line 87, in invoice\n    discounted_cents = discount(subtotal_cents, discount_bps)\n  File \"/tmp/intent-sequential-bqfnit9l/invoice.py\", line 54, in discount\n    raise ValueError('total must be a nonnegative integer, not a boolean')\nValueError: total must be a nonnegative integer, not a boolean\n"
+        },
+        {
+          "passed": true,
+          "rolled": true,
+          "input_tokens": 1901,
+          "usage": {
+            "completion_tokens": 2176,
+            "prompt_tokens": 1901,
+            "total_tokens": 4077,
+            "prompt_tokens_details": {
+              "cached_tokens": 1411
+            }
+          },
+          "seconds": 34.26785688099335,
+          "feedback": ""
+        }
+      ]
+    },
+    {
+      "task": "currency",
+      "passed": true,
+      "attempts": [
+        {
+          "passed": true,
+          "rolled": true,
+          "input_tokens": 1616,
+          "usage": {
+            "completion_tokens": 1147,
+            "prompt_tokens": 1616,
+            "total_tokens": 2763,
+            "prompt_tokens_details": {
+              "cached_tokens": 74
+            }
+          },
+          "seconds": 17.80908971899771,
+          "feedback": ""
+        }
+      ]
+    },
+    {
+      "task": "format",
+      "passed": true,
+      "attempts": [
+        {
+          "passed": true,
+          "rolled": true,
+          "input_tokens": 1606,
+          "usage": {
+            "completion_tokens": 166,
+            "prompt_tokens": 1606,
+            "total_tokens": 1772,
+            "prompt_tokens_details": {
+              "cached_tokens": 74
+            }
+          },
+          "seconds": 2.894888801005436,
+          "feedback": ""
+        }
+      ]
+    },
+    {
+      "task": "merge",
+      "passed": true,
+      "attempts": [
+        {
+          "passed": true,
+          "rolled": true,
+          "input_tokens": 1801,
+          "usage": {
+            "completion_tokens": 262,
+            "prompt_tokens": 1801,
+            "total_tokens": 2063,
+            "prompt_tokens_details": {
+              "cached_tokens": 74
+            }
+          },
+          "seconds": 4.441278381011216,
+          "feedback": ""
+        }
+      ]
+    },
+    {
+      "task": "final",
+      "passed": true,
+      "attempts": [
+        {
+          "passed": false,
+          "rolled": true,
+          "input_tokens": 2026,
+          "usage": {
+            "completion_tokens": 1577,
+            "prompt_tokens": 2026,
+            "total_tokens": 3603,
+            "prompt_tokens_details": {
+              "cached_tokens": 74
+            }
+          },
+          "seconds": 25.113866914995015,
+          "feedback": "Traceback (most recent call last):\n  File \"/tmp/intent-sequential-bqfnit9l/verify.py\", line 20, in <module>\n    reject(lambda:m.subtotal([None]));reject(lambda:m.subtotal([{}]));assert m.invoice([])['currency']=='EUR';assert m.format_money(m.invoice([])['total'])=='0.00'\n  File \"/tmp/intent-sequential-bqfnit9l/verify.py\", line 3, in reject\n    try:f()\n  File \"/tmp/intent-sequential-bqfnit9l/verify.py\", line 20, in <lambda>\n    reject(lambda:m.subtotal([None]));reject(lambda:m.subtotal([{}]));assert m.invoice([])['currency']=='EUR';assert m.format_money(m.invoice([])['total'])=='0.00'\n  File \"/tmp/intent-sequential-bqfnit9l/invoice.py\", line 35, in subtotal\n    quantity = line['quantity']\nKeyError: 'quantity'\n"
+        },
+        {
+          "passed": true,
+          "rolled": true,
+          "input_tokens": 2364,
+          "usage": {
+            "completion_tokens": 1366,
+            "prompt_tokens": 2364,
+            "total_tokens": 3730,
+            "prompt_tokens_details": {
+              "cached_tokens": 718
+            }
+          },
+          "seconds": 21.9980128800089,
+          "feedback": ""
+        }
+      ]
+    }
+  ],
+  "final_state": {
+    "goal": {
+      "constraints": [
+        "Preserve completed functionality",
+        "Use only Python standard library",
+        "EUR is the only currency; USD is superseded"
+      ],
+      "objective": "Build and maintain the invoice Python library",
+      "success": [
+        "All cumulative acceptance tests pass"
+      ]
+    },
+    "active": [],
+    "ready": [],
+    "recent_receipts": [
+      {
+        "id": "format",
+        "status": "completed",
+        "revision": 3
+      },
+      {
+        "id": "invoice",
+        "status": "completed",
+        "revision": 3
+      },
+      {
+        "id": "merge",
+        "status": "completed",
+        "revision": 3
+      },
+      {
+        "id": "money",
+        "status": "completed",
+        "revision": 3
+      },
+      {
+        "id": "negative",
+        "status": "completed",
+        "revision": 3
+      },
+      {
+        "id": "subtotal",
+        "status": "completed",
+        "revision": 3
+      },
+      {
+        "id": "tax",
+        "status": "completed",
+        "revision": 3
+      },
+      {
+        "id": "validation",
+        "status": "completed",
+        "revision": 3
+      }
+    ],
+    "historical_receipt_count": 12
+  },
+  "history_events": 108,
+  "memory_samples": 372,
+  "peak_combined_bytes": 5322829824,
+  "memory_violations": [],
+  "monitor_errors": [],
+  "passed": true
+}

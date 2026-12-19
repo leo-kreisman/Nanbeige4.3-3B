@@ -1,0 +1,4 @@
+{
+  "role": "assistant",
+  "content": "```python\ndef subtotal(lines):\n    \"\"\"Sum quantity * unit_cents for dictionaries in lines.\n\n    Empty list is zero.\n    \"\"\"\n    total = Decimal('0')\n    for line in lines:\n        total += Decimal(line['quantity']) * Decimal(line['unit_cents'])\n    return total\n```"
+}

@@ -41,3 +41,13 @@ The official Q4_K_M DFlash2 GGUF is mirrored as a single release asset. See [DFL
 ## Q3 target bundled with DFlash2
 
 [Q3_K_L + DFlash2 deployment](docs/Q3-DFLASH2.md) documents the 2.31 GB community target, official 514 MB drafter, release downloads, reconstruction and memory validation. Model files are release assets and are not downloaded by git pull.
+
+## External intent memory for a small active context
+
+A local SQLite controller, mandatory OMP hooks and a llama.cpp gateway maintain current goals and task state while retaining completed history outside the active model window. The controlled Linux Q4 sequence passed 12 phases; this does not certify autonomous OMP completion or M3 memory usage.
+
+- [Agent reproduction runbook](docs/INTENT-MEMORY-REPRODUCTION.md): pinned runtime, installation, connections, checks and migration.
+- [Session audit](docs/INTENT-MEMORY-SESSION-AUDIT.md): all retained runs, corrections, calculations and limitations.
+- [Sequential acceptance](docs/INTENT-MEMORY-SEQUENTIAL-ACCEPTANCE.md): cumulative coding criteria and measured accounting scope.
+- [Controller operations](tools/intent_memory/README.md): state actions, hooks, checkpoint and recovery workflow.
+- [Research comparison](docs/EXTERNAL-MEMORY-16K-RESEARCH.md): source evidence and competing approaches.

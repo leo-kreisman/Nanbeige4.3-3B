@@ -1,0 +1,4 @@
+{
+  "role": "assistant",
+  "content": "```python\nfrom decimal import Decimal, ROUND_HALF_UP\n\n\ndef format_money(value):\n    \"\"\"Convert a nonnegative integer number of cents to a string with exactly two decimal places.\n\n    Excludes booleans (bool is a subclass of int) and raises ValueError for invalid input.\n    \"\"\"\n    if isinstance(value, bool) or not isinstance(value, int):\n        raise ValueError(\"value must be a nonnegative integer cents, not a boolean\")\n\n    if value < 0:\n        raise ValueError(\"value must be nonnegative\")\n\n    return f\"{Decimal(value) / Decimal(100):.2f}\"\n```"
+}

@@ -1,0 +1,35 @@
+{
+  "server": "/home/scribe/Projects/llama.cpp-fresh/build/bin/llama-server",
+  "model": "Nanbeige4.3-3B-Q4_K_M.gguf",
+  "backend": "CUDA",
+  "gpu": "RTX 5060 Ti",
+  "flags": [
+    "-ngl",
+    "99",
+    "-c",
+    "16384",
+    "-np",
+    "1",
+    "-fa",
+    "on",
+    "-ctk",
+    "q8_0",
+    "-ctv",
+    "q8_0",
+    "-cram",
+    "0",
+    "--jinja",
+    "--no-warmup",
+    "--reasoning-budget",
+    "1024"
+  ],
+  "sampling": {
+    "first_attempt_temperature": 0,
+    "retry_temperature": 0.6,
+    "seed": "42 + attempt",
+    "thinking": "enabled only on retries",
+    "max_output_tokens": 4096,
+    "server_reasoning_budget": 1024
+  },
+  "memory_guard_gib": 8
+}

@@ -1,0 +1,5 @@
+{
+  "exitCode": 0,
+  "stdout": "",
+  "stderr": "test_cold_context_goal_required (__main__.Tests) ... ok\ntest_completion_requires_real_passing_command (__main__.Tests) ... ok\ntest_dependency_frontier (__main__.Tests) ... ok\ntest_duplicate_state_capsule_not_accumulated (__main__.Tests) ... ok\ntest_evidence_expires_on_revision_change (__main__.Tests) ... ok\ntest_large_tool_output_externalized (__main__.Tests) ... ok\ntest_orphan_result_rejected (__main__.Tests) ... ok\ntest_output_budget_enforced (__main__.Tests) ... ok\ntest_oversized_system_and_current_user_fail_closed (__main__.Tests) ... ok\ntest_read_response_bounded_and_unicode (__main__.Tests) ... ok\ntest_restart_preserves_history (__main__.Tests) ... ok\ntest_rollover_preserves_current_tool_pair_and_archive (__main__.Tests) ... ok\ntest_snapshot_transaction_before_delivery (__main__.Tests) ... ok\ntest_stale_update_and_terminal_reopen (__main__.Tests) ... ok\ntest_terminal_receipts_but_no_active (__main__.Tests) ... ok\n\n----------------------------------------------------------------------\nRan 15 tests in 0.359s\n\nOK\n"
+}

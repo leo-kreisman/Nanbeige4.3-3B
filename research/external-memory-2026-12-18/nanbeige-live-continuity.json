@@ -1,0 +1,89 @@
+{
+  "backend": "http://127.0.0.1:18080",
+  "real_model": true,
+  "scope": "Three state-reconstruction probes with SQLite restarts; not autonomous coding or an 8GB memory-cap test. Coverage acknowledgement is performed by the fixture.",
+  "passed": true,
+  "runs": [
+    {
+      "turn": 0,
+      "passed": true,
+      "rolled": true,
+      "input_tokens_preflight": 290,
+      "usage": {
+        "completion_tokens": 33,
+        "prompt_tokens": 290,
+        "total_tokens": 323,
+        "prompt_tokens_details": {
+          "cached_tokens": 0
+        }
+      },
+      "timings": {
+        "cache_n": 0,
+        "prompt_n": 290,
+        "prompt_ms": 140.705,
+        "prompt_per_token_ms": 0.48518965517241386,
+        "prompt_per_second": 2061.049713940514,
+        "predicted_n": 33,
+        "predicted_ms": 438.202,
+        "predicted_per_token_ms": 13.6938125,
+        "predicted_per_second": 73.02568221961562
+      },
+      "elapsed_seconds": 0.5849233509798069,
+      "answer": "```json\n{\n  \"currency\": \"EUR\",\n  \"completed\": [\"migration\"],\n  \"next\": \"endpoint\"\n}\n```"
+    },
+    {
+      "turn": 1,
+      "passed": true,
+      "rolled": true,
+      "input_tokens_preflight": 290,
+      "usage": {
+        "completion_tokens": 33,
+        "prompt_tokens": 290,
+        "total_tokens": 323,
+        "prompt_tokens_details": {
+          "cached_tokens": 289
+        }
+      },
+      "timings": {
+        "cache_n": 289,
+        "prompt_n": 1,
+        "prompt_ms": 13.606,
+        "prompt_per_token_ms": 13.606,
+        "prompt_per_second": 73.49698662354844,
+        "predicted_n": 33,
+        "predicted_ms": 428.493,
+        "predicted_per_token_ms": 13.39040625,
+        "predicted_per_second": 74.68033316763635
+      },
+      "elapsed_seconds": 0.44519381699501537,
+      "answer": "```json\n{\n  \"currency\": \"EUR\",\n  \"completed\": [\"migration\"],\n  \"next\": \"endpoint\"\n}\n```"
+    },
+    {
+      "turn": 2,
+      "passed": true,
+      "rolled": true,
+      "input_tokens_preflight": 290,
+      "usage": {
+        "completion_tokens": 33,
+        "prompt_tokens": 290,
+        "total_tokens": 323,
+        "prompt_tokens_details": {
+          "cached_tokens": 289
+        }
+      },
+      "timings": {
+        "cache_n": 289,
+        "prompt_n": 1,
+        "prompt_ms": 14.197,
+        "prompt_per_token_ms": 14.197,
+        "prompt_per_second": 70.43741635556808,
+        "predicted_n": 33,
+        "predicted_ms": 428.923,
+        "predicted_per_token_ms": 13.40384375,
+        "predicted_per_second": 74.6054653166186
+      },
+      "elapsed_seconds": 0.4458401080046315,
+      "answer": "```json\n{\n  \"currency\": \"EUR\",\n  \"completed\": [\"migration\"],\n  \"next\": \"endpoint\"\n}\n```"
+    }
+  ]
+}

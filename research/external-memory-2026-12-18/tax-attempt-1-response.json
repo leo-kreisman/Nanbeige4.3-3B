@@ -1,0 +1,4 @@
+{
+  "role": "assistant",
+  "content": "```python\nfrom decimal import Decimal, ROUND_HALF_UP\n\nfrom decimal import Decimal, ROUND_HALF_UP, InvalidOperation\n\n\ndef tax(total, basis_points):\n    \"\"\"Return the integer half-up tax amount in cents.\n\n    ``total`` must be a nonnegative integer (not a bool).\n    ``basis_points`` must be an integer (not a bool) that may exceed 10000.\n\n    Raises:\n        ValueError: If either argument fails validation.\n    \"\"\"\n    if isinstance(total, bool) or not isinstance(total, int) or total < 0:\n        raise ValueError('total must be a nonnegative integer, not a boolean')\n    if isinstance(basis_points, bool) or not isinstance(basis_points, int):\n        raise ValueError('basis_points must be an integer, not a boolean')\n\n    tax_cents = (Decimal(total) * Decimal(basis_points) / Decimal(10000)).quantize(\n        Decimal('1'), rounding=ROUND_HALF_UP\n    )\n    return int(tax_cents)\n```"
+}

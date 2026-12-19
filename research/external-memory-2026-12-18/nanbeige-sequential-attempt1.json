@@ -1,0 +1,223 @@
+{
+  "scope": "Real sequential code generation with external deterministic task registration, coverage acknowledgement and test execution. Not autonomous OMP orchestration. Linux RSS plus per-process NVIDIA allocation sampled every 0.5s; not a cgroup hard cap or Mac measurement. Verification child processes and OS page cache are excluded.",
+  "stages": [
+    {
+      "task": "money",
+      "passed": true,
+      "attempts": [
+        {
+          "passed": true,
+          "rolled": false,
+          "input_tokens": 337,
+          "usage": {
+            "completion_tokens": 78,
+            "prompt_tokens": 337,
+            "total_tokens": 415,
+            "prompt_tokens_details": {
+              "cached_tokens": 0
+            }
+          },
+          "seconds": 1.2326580749941058,
+          "feedback": ""
+        }
+      ]
+    },
+    {
+      "task": "negative",
+      "passed": true,
+      "attempts": [
+        {
+          "passed": true,
+          "rolled": true,
+          "input_tokens": 381,
+          "usage": {
+            "completion_tokens": 117,
+            "prompt_tokens": 381,
+            "total_tokens": 498,
+            "prompt_tokens_details": {
+              "cached_tokens": 57
+            }
+          },
+          "seconds": 1.7378609830047935,
+          "feedback": ""
+        }
+      ]
+    },
+    {
+      "task": "finite",
+      "passed": true,
+      "attempts": [
+        {
+          "passed": true,
+          "rolled": true,
+          "input_tokens": 448,
+          "usage": {
+            "completion_tokens": 196,
+            "prompt_tokens": 448,
+            "total_tokens": 644,
+            "prompt_tokens_details": {
+              "cached_tokens": 57
+            }
+          },
+          "seconds": 2.8756254310137592,
+          "feedback": ""
+        }
+      ]
+    },
+    {
+      "task": "subtotal",
+      "passed": true,
+      "attempts": [
+        {
+          "passed": true,
+          "rolled": true,
+          "input_tokens": 560,
+          "usage": {
+            "completion_tokens": 272,
+            "prompt_tokens": 560,
+            "total_tokens": 832,
+            "prompt_tokens_details": {
+              "cached_tokens": 57
+            }
+          },
+          "seconds": 3.982149549003225,
+          "feedback": ""
+        }
+      ]
+    },
+    {
+      "task": "validation",
+      "passed": true,
+      "attempts": [
+        {
+          "passed": true,
+          "rolled": true,
+          "input_tokens": 657,
+          "usage": {
+            "completion_tokens": 447,
+            "prompt_tokens": 657,
+            "total_tokens": 1104,
+            "prompt_tokens_details": {
+              "cached_tokens": 57
+            }
+          },
+          "seconds": 6.559760194999399,
+          "feedback": ""
+        }
+      ]
+    },
+    {
+      "task": "discount",
+      "passed": false,
+      "attempts": [
+        {
+          "passed": false,
+          "rolled": true,
+          "input_tokens": 929,
+          "usage": {
+            "completion_tokens": 758,
+            "prompt_tokens": 929,
+            "total_tokens": 1687,
+            "prompt_tokens_details": {
+              "cached_tokens": 57
+            }
+          },
+          "seconds": 11.29524034098722,
+          "feedback": "Traceback (most recent call last):\n  File \"/tmp/intent-sequential-mtup95d1/verify.py\", line 15, in <module>\n    assert m.discount(105,1000)==95; assert m.discount(100,10000)==0; reject(lambda:m.discount(100,10001)); reject(lambda:m.discount(True,0))\nAssertionError\n"
+        },
+        {
+          "passed": false,
+          "rolled": true,
+          "input_tokens": 1348,
+          "usage": {
+            "completion_tokens": 758,
+            "prompt_tokens": 1348,
+            "total_tokens": 2106,
+            "prompt_tokens_details": {
+              "cached_tokens": 910
+            }
+          },
+          "seconds": 11.340129884018097,
+          "feedback": "Traceback (most recent call last):\n  File \"/tmp/intent-sequential-mtup95d1/verify.py\", line 15, in <module>\n    assert m.discount(105,1000)==95; assert m.discount(100,10000)==0; reject(lambda:m.discount(100,10001)); reject(lambda:m.discount(True,0))\nAssertionError\n"
+        },
+        {
+          "passed": false,
+          "rolled": true,
+          "input_tokens": 1348,
+          "usage": {
+            "completion_tokens": 758,
+            "prompt_tokens": 1348,
+            "total_tokens": 2106,
+            "prompt_tokens_details": {
+              "cached_tokens": 1347
+            }
+          },
+          "seconds": 11.21887907202472,
+          "feedback": "Traceback (most recent call last):\n  File \"/tmp/intent-sequential-mtup95d1/verify.py\", line 15, in <module>\n    assert m.discount(105,1000)==95; assert m.discount(100,10000)==0; reject(lambda:m.discount(100,10001)); reject(lambda:m.discount(True,0))\nAssertionError\n"
+        }
+      ]
+    }
+  ],
+  "final_state": {
+    "goal": {
+      "constraints": [
+        "Preserve completed functionality",
+        "Use only Python standard library"
+      ],
+      "objective": "Build and maintain the invoice Python library",
+      "success": [
+        "All cumulative acceptance tests pass"
+      ]
+    },
+    "active": [
+      {
+        "id": "discount",
+        "revision": 2,
+        "status": "in_progress",
+        "title": "Implement discount(total, basis_points): integer half-up discounted total; 1000 means 10 percent. Require nonnegative integer total and integer basis_points from 0 through 10000, excluding bool.",
+        "criteria": [
+          "cumulative-tests"
+        ],
+        "deps": [
+          "validation"
+        ],
+        "next_action": "Implement discount(total, basis_points): integer half-up discounted total; 1000 means 10 percent. Require nonnegative integer total and integer basis_points from 0 through 10000, excluding bool."
+      }
+    ],
+    "ready": [],
+    "recent_receipts": [
+      {
+        "id": "finite",
+        "status": "completed",
+        "revision": 3
+      },
+      {
+        "id": "money",
+        "status": "completed",
+        "revision": 3
+      },
+      {
+        "id": "negative",
+        "status": "completed",
+        "revision": 3
+      },
+      {
+        "id": "subtotal",
+        "status": "completed",
+        "revision": 3
+      },
+      {
+        "id": "validation",
+        "status": "completed",
+        "revision": 3
+      }
+    ],
+    "historical_receipt_count": 5
+  },
+  "history_events": 52,
+  "memory_samples": 97,
+  "peak_combined_bytes": 5601570816,
+  "memory_violations": [],
+  "monitor_errors": [],
+  "passed": false
+}

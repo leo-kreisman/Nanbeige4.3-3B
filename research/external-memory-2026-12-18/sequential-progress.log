@@ -1,0 +1,7 @@
+{"task": "money", "passed": true, "attempts": 1, "tokens": 337}
+{"task": "negative", "passed": true, "attempts": 1, "tokens": 381}
+{"task": "finite", "passed": true, "attempts": 1, "tokens": 448}
+{"task": "subtotal", "passed": true, "attempts": 1, "tokens": 560}
+{"task": "validation", "passed": true, "attempts": 1, "tokens": 657}
+{"task": "discount", "passed": false, "attempts": 3, "tokens": 1348}
+{"passed": false, "report": "/home/scribe/Projects/Nanbeige4.3-3B/research/external-memory-2026-12-18/nanbeige-sequential.json"}

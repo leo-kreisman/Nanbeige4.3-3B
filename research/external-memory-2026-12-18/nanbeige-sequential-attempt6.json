@@ -1,0 +1,119 @@
+{
+  "scope": "Real sequential code generation with external deterministic task registration, coverage acknowledgement and test execution. Not autonomous OMP orchestration. Linux RSS plus per-process NVIDIA allocation sampled every 0.5s; not a cgroup hard cap or Mac measurement. Verification child processes and OS page cache are excluded.",
+  "stages": [
+    {
+      "task": "money",
+      "passed": true,
+      "attempts": [
+        {
+          "passed": true,
+          "rolled": false,
+          "input_tokens": 348,
+          "usage": {
+            "completion_tokens": 78,
+            "prompt_tokens": 348,
+            "total_tokens": 426,
+            "prompt_tokens_details": {
+              "cached_tokens": 0
+            }
+          },
+          "seconds": 1.2238716260180809,
+          "feedback": ""
+        }
+      ]
+    },
+    {
+      "task": "negative",
+      "passed": false,
+      "attempts": [
+        {
+          "passed": false,
+          "rolled": true,
+          "input_tokens": 391,
+          "usage": {
+            "completion_tokens": 99,
+            "prompt_tokens": 391,
+            "total_tokens": 490,
+            "prompt_tokens_details": {
+              "cached_tokens": 68
+            }
+          },
+          "seconds": 1.463288889004616,
+          "feedback": "Traceback (most recent call last):\n  File \"/tmp/intent-sequential-2w8itzp6/verify.py\", line 6, in <module>\n    assert m.cents('1.235')==124; assert m.cents('0.10')==10\n  File \"/tmp/intent-sequential-2w8itzp6/invoice.py\", line 5, in cents\n    if text < 0:\nTypeError: '<' not supported between instances of 'str' and 'int'\n"
+        },
+        {
+          "passed": false,
+          "rolled": true,
+          "input_tokens": 582,
+          "usage": {
+            "completion_tokens": 99,
+            "prompt_tokens": 582,
+            "total_tokens": 681,
+            "prompt_tokens_details": {
+              "cached_tokens": 341
+            }
+          },
+          "seconds": 1.4471762390166987,
+          "feedback": "Traceback (most recent call last):\n  File \"/tmp/intent-sequential-2w8itzp6/verify.py\", line 6, in <module>\n    assert m.cents('1.235')==124; assert m.cents('0.10')==10\n  File \"/tmp/intent-sequential-2w8itzp6/invoice.py\", line 5, in cents\n    if text < 0:\nTypeError: '<' not supported between instances of 'str' and 'int'\n"
+        },
+        {
+          "passed": false,
+          "rolled": true,
+          "input_tokens": 582,
+          "usage": {
+            "completion_tokens": 180,
+            "prompt_tokens": 582,
+            "total_tokens": 762,
+            "prompt_tokens_details": {
+              "cached_tokens": 529
+            }
+          },
+          "seconds": 2.5264944010123145,
+          "feedback": "Traceback (most recent call last):\n  File \"/tmp/intent-sequential-2w8itzp6/verify.py\", line 6, in <module>\n    assert m.cents('1.235')==124; assert m.cents('0.10')==10\n  File \"/tmp/intent-sequential-2w8itzp6/invoice.py\", line 5, in cents\n    if text < 0:\nTypeError: '<' not supported between instances of 'str' and 'int'\n"
+        }
+      ]
+    }
+  ],
+  "final_state": {
+    "goal": {
+      "constraints": [
+        "Preserve completed functionality",
+        "Use only Python standard library"
+      ],
+      "objective": "Build and maintain the invoice Python library",
+      "success": [
+        "All cumulative acceptance tests pass"
+      ]
+    },
+    "active": [
+      {
+        "id": "negative",
+        "revision": 2,
+        "status": "in_progress",
+        "title": "cents must reject negative amounts with ValueError.",
+        "criteria": [
+          "cumulative-tests"
+        ],
+        "deps": [
+          "money"
+        ],
+        "next_action": "cents must reject negative amounts with ValueError."
+      }
+    ],
+    "ready": [],
+    "recent_receipts": [
+      {
+        "id": "money",
+        "status": "completed",
+        "revision": 3
+      }
+    ],
+    "historical_receipt_count": 1
+  },
+  "history_events": 20,
+  "memory_samples": 13,
+  "peak_combined_bytes": 5191884800,
+  "memory_violations": [],
+  "monitor_errors": [],
+  "passed": false
+}

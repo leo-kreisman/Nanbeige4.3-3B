@@ -1,0 +1,5 @@
+{
+  "exit_code": 0,
+  "stdout": "{\n  \"command\": [\n    \"/home/scribe/Projects/llama.cpp-fresh/build/bin/llama-server\",\n    \"-m\",\n    \"/home/scribe/Projects/Nanbeige4.3-3B/models/Nanbeige4.3-3B-Q4_K_M.gguf\",\n    \"--host\",\n    \"127.0.0.1\",\n    \"--port\",\n    \"18080\",\n    \"-ngl\",\n    \"99\",\n    \"-c\",\n    \"16384\",\n    \"-np\",\n    \"1\",\n    \"-fa\",\n    \"on\",\n    \"-ctk\",\n    \"q8_0\",\n    \"-ctv\",\n    \"q8_0\",\n    \"-cram\",\n    \"0\",\n    \"--jinja\",\n    \"--no-warmup\",\n    \"--reasoning-budget\",\n    \"1024\"\n  ],\n  \"model_sha256\": \"13e6af49c47760a4f05cb438ca6d0828ff351f937e9f3fd78ae87a54b23c67d8\",\n  \"memory_limit\": \"Not enforced by this launcher; use the documented measurement procedure\"\n}\n",
+  "stderr": ""
+}

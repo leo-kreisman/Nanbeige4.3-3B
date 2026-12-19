@@ -1,0 +1,16 @@
+{
+  "passed": true,
+  "stages": 12,
+  "attempts": 16,
+  "rotated_requests": 15,
+  "input_min": 354,
+  "input_max": 2364,
+  "model_seconds": 193.17664579304983,
+  "peak_combined_gib": 4.957271575927734,
+  "memory_samples": 372,
+  "violations": 0,
+  "monitor_errors": [],
+  "active_tasks": 0,
+  "completed_receipts": 12,
+  "token_counts_match": true
+}

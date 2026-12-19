@@ -1,0 +1,13 @@
+{
+  "scope": "Pure upstream snapshot algorithm; no host or model run",
+  "checks": [
+    "resolved_error_removed",
+    "decision_latest_key_wins",
+    "10000_events_snapshot_under_2048_bytes",
+    "deterministic_snapshot"
+  ],
+  "staleRequestStillPresent": true,
+  "snapshotBytes": 1981,
+  "renderMs": 5.541979999999981,
+  "smallSnapshot": "<context_mode_state session=\"probe\" upto=\"6\">\nnow: The legacy migration is complete. Work on the new feature.\ndecided #5: port=9553\nasked #1: Implement the legacy migration.\nmore: ctx_search(queries:[], scope:\"session\")\n</context_mode_state>"
+}

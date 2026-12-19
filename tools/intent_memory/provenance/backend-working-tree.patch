@@ -1,0 +1,159 @@
+diff --git a/common/arg.cpp b/common/arg.cpp
+index c4c4e143..0526d4d0 100644
+--- a/common/arg.cpp
++++ b/common/arg.cpp
+@@ -2769,6 +2769,19 @@ common_params_context common_params_parser_init(common_params & params, llama_ex
+             llm_add_n_cpu_ffn_overrides(value, LLM_FFN_EXPS_REGEX, params.tensor_buft_overrides);
+         }
+     ).set_env("LLAMA_ARG_N_CPU_MOE"));
++    add_opt(common_arg(
++        {"-moe-nref", "--moe-norm-ref"}, "N",
++        "EXPERIMENTAL: renormalize MoE expert weights by the probability mass of the top-N\n"
++        "experts instead of the N experts that were selected (arXiv:2609.04575). Lets the\n"
++        "number of *activated* experts be lowered without the associated output-gain loss.\n"
++        "N must be >= the model's active expert count; 0 disables (default).",
++        [](common_params & params, int value) {
++            if (value < 0) {
++                throw std::invalid_argument("invalid value");
++            }
++            params.n_expert_norm_ref = (uint32_t) value;
++        }
++    ).set_env("LLAMA_ARG_MOE_NORM_REF"));
+     add_opt(common_arg(
+         {"-ncffn", "--n-cpu-ffn"}, "N",
+         "keep the dense FFN weights of the first N layers in the CPU\n"
+diff --git a/common/common.cpp b/common/common.cpp
+index d162a388..bb769384 100644
+--- a/common/common.cpp
++++ b/common/common.cpp
+@@ -1746,6 +1746,7 @@ struct llama_context_params common_context_params_to_llama(const common_params &
+     cparams.offload_kqv       = !params.no_kv_offload;
+     cparams.no_perf           = params.no_perf;
+     cparams.op_offload        = !params.no_op_offload;
++    cparams.n_expert_norm_ref = params.n_expert_norm_ref;
+     cparams.swa_full          = params.swa_full;
+     cparams.kv_unified        = params.kv_unified;
+ 
+diff --git a/common/common.h b/common/common.h
+index 63d0badd..4535f18f 100644
+--- a/common/common.h
++++ b/common/common.h
+@@ -456,6 +456,7 @@ struct common_params {
+     int32_t n_sequences           =     1; // number of sequences to decode
+     int32_t n_outputs_max         =     0; // max outputs in a batch (0 = n_batch)
+     int32_t n_outputs_max_per_seq =     1; // max outputs per sequence
++    uint32_t n_expert_norm_ref    =     0; // EXPERIMENTAL: MoE renorm reference set size k2 (0 = standard, arXiv:2609.04575)
+     int32_t grp_attn_n            =     1; // group-attention factor
+     int32_t grp_attn_w            =   512; // group-attention width
+     int32_t n_print               =    -1; // print token count every n tokens (-1 = disabled)
+diff --git a/include/llama.h b/include/llama.h
+index 3ab93593..b896d367 100644
+--- a/include/llama.h
++++ b/include/llama.h
+@@ -400,6 +400,18 @@ extern "C" {
+         bool offload_kqv; // offload the KQV ops (including the KV cache) to GPU
+         bool no_perf;     // measure performance timings
+         bool op_offload;  // offload host tensor operations to device
++
++        // EXPERIMENTAL: decouple the MoE renormalization reference set from the
++        // activated-expert count (arXiv:2609.04575, "Training-Free Halving of
++        // Activated Experts in Fine-Grained MoE Models").
++        //
++        // MoE blocks activate the top k1 experts but renormalize by the mass of
++        // the top k2 experts, k2 >= k1. At k2 == k1 this is the standard path; at
++        // k2 > k1 the expert-branch output gain is held at the value the model was
++        // trained with, which is what lets k1 be lowered without the usual sharp
++        // accuracy loss. 0 = disabled (use standard top-k1 renormalization).
++        // Only consulted for SOFTMAX gating with renorm enabled today.
++        uint32_t n_expert_norm_ref; // default: 0
+         bool swa_full;    // use full-size SWA cache (https://github.com/ggml-org/llama.cpp/pull/13194#issuecomment-2868343055)
+                           // NOTE: setting to false when n_seq_max > 1 can cause bad performance in some cases
+                           //       ref: https://github.com/ggml-org/llama.cpp/pull/13845#issuecomment-2924800573
+diff --git a/src/llama-context.cpp b/src/llama-context.cpp
+index 6334f3cc..2c2ff7cb 100644
+--- a/src/llama-context.cpp
++++ b/src/llama-context.cpp
+@@ -270,6 +270,7 @@ llama_context::llama_context(
+     }
+ 
+     cparams.op_offload = params.op_offload;
++    cparams.n_expert_norm_ref = params.n_expert_norm_ref;
+     cparams.kv_unified = params.kv_unified;
+ 
+     // initialized later
+@@ -3649,6 +3650,7 @@ llama_context_params llama_context_default_params() {
+         /*.offload_kqv                 =*/ true,
+         /*.no_perf                     =*/ true,
+         /*.op_offload                  =*/ true,
++        /*.n_expert_norm_ref           =*/ 0,
+         /*.swa_full                    =*/ true,
+         /*.kv_unified                  =*/ false,
+         /*.sampler                     =*/ nullptr,
+diff --git a/src/llama-cparams.h b/src/llama-cparams.h
+index b592de18..59aad00d 100644
+--- a/src/llama-cparams.h
++++ b/src/llama-cparams.h
+@@ -54,6 +54,10 @@ struct llama_cparams {
+     bool kv_unified;
+     bool pipeline_parallel;
+ 
++    // EXPERIMENTAL: MoE renormalization reference set size (k2 >= k1). 0 = standard.
++    // See llama_context_params::n_expert_norm_ref and arXiv:2609.04575.
++    uint32_t n_expert_norm_ref;
++
+     std::vector<bool> embeddings_layer_inp; // [n_layer()] extract input embeddings for layer
+ 
+     enum llama_context_type ctx_type;
+diff --git a/src/llama-graph.cpp b/src/llama-graph.cpp
+index 5855393e..3a8b44d9 100644
+--- a/src/llama-graph.cpp
++++ b/src/llama-graph.cpp
+@@ -2134,7 +2134,47 @@ ggml_tensor * llm_graph_context::build_moe_ffn(
+     if (norm_w) {
+         weights = ggml_reshape_2d(ctx0, weights, n_expert_used, n_tokens);
+ 
+-        ggml_tensor * weights_sum = ggml_sum_rows(ctx0, weights); // [1, n_tokens]
++        // EXPERIMENTAL (arXiv:2609.04575): decouple the renormalization reference set
++        // from the activated-expert count. Standard renorm divides by the mass of the
++        // k1 experts that were selected; that sum *grows* with k1, so lowering k1 also
++        // shrinks the expert-branch output gain, which is what causes the sharp accuracy
++        // loss. Here k1 experts are still activated, but the denominator is the mass of
++        // the top-k2 experts (k2 >= k1), holding the gain at its trained value.
++        // At k2 == k1 or k2 == 0 the standard path below is untouched.
++        ggml_tensor * weights_sum = nullptr;
++        if (cparams.n_expert_norm_ref > 0 && cparams.n_expert_norm_ref >= (uint32_t) n_expert_used &&
++            cparams.n_expert_norm_ref != (uint32_t) n_expert_used) {
++
++            // gate only supports SOFTMAX_WEIGHT today, which takes the softmax over the
++            // selected set; the reference-sum trick needs the real softmax over all experts.
++            if (gating_op != LLAMA_EXPERT_GATING_FUNC_TYPE_SOFTMAX &&
++                gating_op != LLAMA_EXPERT_GATING_FUNC_TYPE_SOFTMAX_WEIGHT) {
++                GGML_ABORT("fatal error: n_expert_norm_ref requires softmax gating");
++            }
++
++            const int64_t n_ref = std::min<int64_t>(cparams.n_expert_norm_ref, n_expert);
++
++            ggml_tensor * probs_full = selection_probs; // [n_expert, n_tokens], unbiased
++            if (gating_op == LLAMA_EXPERT_GATING_FUNC_TYPE_SOFTMAX_WEIGHT) {
++                probs_full = ggml_soft_max(ctx0, probs_full);
++                cb(probs_full, "ffn_moe_probs_softmax_full", il);
++            }
++
++            // NOTE: same layout convention as the selected-expert path above - the gather
++            // source must be [1, n_expert, n_tokens] so that rows are indexed along the
++            // expert axis (ggml_get_rows takes the row length from ne[0]).
++            ggml_tensor * probs_ref = ggml_reshape_3d(ctx0, probs_full, 1, n_expert, n_tokens);
++
++            ggml_tensor * sel_ref = ggml_argsort_top_k(ctx0, probs_full, n_ref); // [n_ref, n_tokens]
++            ggml_tensor * p_ref   = ggml_get_rows(ctx0, probs_ref, sel_ref);     // [1, n_ref, n_tokens]
++            p_ref = ggml_reshape_2d(ctx0, p_ref, n_ref, n_tokens);
++            weights_sum = ggml_sum_rows(ctx0, p_ref); // [1, n_tokens]
++            cb(weights_sum, "ffn_moe_weights_sum_ref", il);
++        }
++
++        if (weights_sum == nullptr) {
++            weights_sum = ggml_sum_rows(ctx0, weights); // [1, n_tokens]
++        }
+         cb(weights_sum, "ffn_moe_weights_sum", il);
+ 
+         // Avoid division by zero, clamp to smallest number representable by F16

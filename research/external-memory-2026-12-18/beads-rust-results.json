@@ -1,0 +1,58 @@
+{
+  "version": "0.7.6",
+  "sha256": "56baae2df5e7cc6f6537e05fd5f560192a9d5ceb02659c61b10b9610b45eb3ef",
+  "scope": "Real CLI dependency and history test; no LLM",
+  "beforeReady": [
+    {
+      "created_at": "2026-12-18T22:43:15.849120581Z",
+      "created_by": "unknown",
+      "id": "br-workflow-8g6rbb-2fs",
+      "issue_type": "task",
+      "labels": [],
+      "priority": 2,
+      "status": "open",
+      "title": "Create schema",
+      "updated_at": "2026-12-18T22:43:15.849120581Z"
+    }
+  ],
+  "afterReady": [
+    {
+      "created_at": "2026-12-18T22:43:22.019356539Z",
+      "created_by": "unknown",
+      "id": "br-workflow-8g6rbb-i62",
+      "issue_type": "task",
+      "labels": [],
+      "priority": 2,
+      "status": "open",
+      "title": "Implement API",
+      "updated_at": "2026-12-18T22:43:22.069352894Z"
+    }
+  ],
+  "closed": [
+    {
+      "id": "br-workflow-8g6rbb-2fs",
+      "title": "Create schema",
+      "status": "closed",
+      "priority": 2,
+      "issue_type": "task",
+      "created_at": "2026-12-18T22:43:15.849120581Z",
+      "created_by": "unknown",
+      "updated_at": "2026-12-18T22:43:22.166173094Z",
+      "closed_at": "2026-12-18T22:43:22.165857686Z",
+      "close_reason": "Schema implemented",
+      "source_repo": "br-workflow-8G6rBb",
+      "source_repo_path": "/tmp/br-workflow-8G6rBb",
+      "compaction_level": 0,
+      "original_size": 0,
+      "dependents": [
+        {
+          "id": "br-workflow-8g6rbb-i62",
+          "title": "Implement API",
+          "status": "open",
+          "priority": 2,
+          "dependency_type": "blocks"
+        }
+      ]
+    }
+  ]
+}

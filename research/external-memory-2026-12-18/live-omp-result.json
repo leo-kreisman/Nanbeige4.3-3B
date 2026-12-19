@@ -1,0 +1,47 @@
+{
+  "exit_code": 0,
+  "stdout": "ok\n",
+  "stderr": "Working...\n",
+  "inference_calls": 2,
+  "template_request_sizes": [
+    6677,
+    6677,
+    6677,
+    6677,
+    7158,
+    7158,
+    7158,
+    7158
+  ],
+  "template_parts": [
+    {
+      "keys": [
+        "max_tokens",
+        "messages",
+        "model",
+        "store",
+        "stream",
+        "stream_options",
+        "tools"
+      ],
+      "messages": [
+        [
+          "system",
+          4541
+        ],
+        [
+          "system",
+          628
+        ],
+        [
+          "user",
+          219
+        ]
+      ],
+      "tools": [
+        "intent_state",
+        "intent_read"
+      ]
+    }
+  ]
+}

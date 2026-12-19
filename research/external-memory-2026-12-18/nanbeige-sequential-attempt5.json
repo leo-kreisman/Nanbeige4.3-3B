@@ -1,0 +1,16 @@
+{
+  "scope": "Real sequential code generation with external deterministic task registration, coverage acknowledgement and test execution. Not autonomous OMP orchestration. Linux RSS plus per-process NVIDIA allocation sampled every 0.5s; not a cgroup hard cap or Mac measurement. Verification child processes and OS page cache are excluded.",
+  "stages": [],
+  "error": "timed out",
+  "memory_samples": 1,
+  "peak_combined_bytes": 8790605824,
+  "memory_violations": [
+    {
+      "rss_bytes": 4558553088,
+      "gpu_bytes": 4232052736,
+      "combined_bytes": 8790605824
+    }
+  ],
+  "monitor_errors": [],
+  "passed": false
+}

@@ -1,0 +1,73 @@
+{
+  "schema_version": 1,
+  "model": {
+    "repo": "Nanbeige/Nanbeige4.3-3B-GGUF",
+    "revision": "fe50591c889c2beeb957f0bc39a9bec23783846f",
+    "filename": "Nanbeige4.3-3B-Q4_K_M.gguf",
+    "bytes": 2793675360,
+    "sha256": "13e6af49c47760a4f05cb438ca6d0828ff351f937e9f3fd78ae87a54b23c67d8",
+    "publisher_sha256": "13e6af49c47760a4f05cb438ca6d0828ff351f937e9f3fd78ae87a54b23c67d8"
+  },
+  "backend": {
+    "repository": "https://github.com/ggml-org/llama.cpp.git",
+    "revision": "002a12ad25503a93501b2e188c360029830a241a",
+    "observed_binary_sha256": "3e4a917fa95deccc0ac85aca0d8ad5e924204c3daf68d11a3c0aa87d92590f2d",
+    "working_tree_patch": "provenance/backend-working-tree.patch",
+    "patch_note": "Captured source-tree difference. MoE norm-reference option defaults to zero and was not enabled for this dense model. Source-tree provenance is not proof of binary build provenance.",
+    "build": {
+      "type": "Release",
+      "cuda": "12.8",
+      "GGML_CUDA": true,
+      "GGML_CUDA_GRAPHS": true,
+      "GGML_NATIVE": true,
+      "LLAMA_BUILD_MTMD": false
+    }
+  },
+  "software": {
+    "python": "3.10.12",
+    "sqlite": "3.37.2",
+    "omp": "17.3.5",
+    "bun": "1.3.11",
+    "node": "24.14.0",
+    "cmake": "4.4.3",
+    "gcc": "11.4.0",
+    "nvidia_driver": "580.159.03"
+  },
+  "hardware": {
+    "os": "Linux 6.12.10-76061203-generic x86_64",
+    "gpu": "NVIDIA RTX 5060 Ti 16311 MiB",
+    "selected_cuda_device": "1",
+    "note": "This is the measured host, not a Mac emulation."
+  },
+  "server": {
+    "host": "127.0.0.1",
+    "port": 18080,
+    "flags": [
+      "-ngl",
+      "99",
+      "-c",
+      "16384",
+      "-np",
+      "1",
+      "-fa",
+      "on",
+      "-ctk",
+      "q8_0",
+      "-ctv",
+      "q8_0",
+      "-cram",
+      "0",
+      "--jinja",
+      "--no-warmup",
+      "--reasoning-budget",
+      "1024"
+    ]
+  },
+  "budget": {
+    "context": 16384,
+    "reserve": 4096,
+    "interactive_input_target": 10000,
+    "sequential_input_target": 6000,
+    "sampled_guard_gib": 8
+  }
+}

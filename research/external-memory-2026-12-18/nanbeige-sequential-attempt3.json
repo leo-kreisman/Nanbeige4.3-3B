@@ -1,0 +1,353 @@
+{
+  "scope": "Real sequential code generation with external deterministic task registration, coverage acknowledgement and test execution. Not autonomous OMP orchestration. Linux RSS plus per-process NVIDIA allocation sampled every 0.5s; not a cgroup hard cap or Mac measurement. Verification child processes and OS page cache are excluded.",
+  "stages": [
+    {
+      "task": "money",
+      "passed": true,
+      "attempts": [
+        {
+          "passed": true,
+          "rolled": false,
+          "input_tokens": 337,
+          "usage": {
+            "completion_tokens": 78,
+            "prompt_tokens": 337,
+            "total_tokens": 415,
+            "prompt_tokens_details": {
+              "cached_tokens": 0
+            }
+          },
+          "seconds": 1.2589332630159333,
+          "feedback": ""
+        }
+      ]
+    },
+    {
+      "task": "negative",
+      "passed": true,
+      "attempts": [
+        {
+          "passed": false,
+          "rolled": true,
+          "input_tokens": 381,
+          "usage": {
+            "completion_tokens": 112,
+            "prompt_tokens": 381,
+            "total_tokens": 493,
+            "prompt_tokens_details": {
+              "cached_tokens": 0
+            }
+          },
+          "seconds": 1.6934353340184316,
+          "feedback": "Traceback (most recent call last):\n  File \"/tmp/intent-sequential-kjcfz51r/verify.py\", line 6, in <module>\n    assert m.cents('1.235')==124; assert m.cents('0.10')==10\n  File \"/tmp/intent-sequential-kjcfz51r/invoice.py\", line 9, in cents\n    if text < 0:\nTypeError: '<' not supported between instances of 'str' and 'int'\n"
+        },
+        {
+          "passed": false,
+          "rolled": true,
+          "input_tokens": 538,
+          "usage": {
+            "completion_tokens": 368,
+            "prompt_tokens": 538,
+            "total_tokens": 906,
+            "prompt_tokens_details": {
+              "cached_tokens": 0
+            }
+          },
+          "seconds": 5.317625366995344,
+          "feedback": "Traceback (most recent call last):\n  File \"/tmp/intent-sequential-kjcfz51r/verify.py\", line 1, in <module>\n    import invoice as m\n  File \"/tmp/intent-sequential-kjcfz51r/invoice.py\", line 12\n    ```\n    ^\nSyntaxError: invalid syntax\n"
+        },
+        {
+          "passed": true,
+          "rolled": true,
+          "input_tokens": 719,
+          "usage": {
+            "completion_tokens": 117,
+            "prompt_tokens": 719,
+            "total_tokens": 836,
+            "prompt_tokens_details": {
+              "cached_tokens": 0
+            }
+          },
+          "seconds": 1.9045515510078985,
+          "feedback": ""
+        }
+      ]
+    },
+    {
+      "task": "finite",
+      "passed": true,
+      "attempts": [
+        {
+          "passed": true,
+          "rolled": true,
+          "input_tokens": 448,
+          "usage": {
+            "completion_tokens": 194,
+            "prompt_tokens": 448,
+            "total_tokens": 642,
+            "prompt_tokens_details": {
+              "cached_tokens": 0
+            }
+          },
+          "seconds": 2.8918365050049033,
+          "feedback": ""
+        }
+      ]
+    },
+    {
+      "task": "subtotal",
+      "passed": true,
+      "attempts": [
+        {
+          "passed": true,
+          "rolled": true,
+          "input_tokens": 558,
+          "usage": {
+            "completion_tokens": 270,
+            "prompt_tokens": 558,
+            "total_tokens": 828,
+            "prompt_tokens_details": {
+              "cached_tokens": 0
+            }
+          },
+          "seconds": 4.0056204150023405,
+          "feedback": ""
+        }
+      ]
+    },
+    {
+      "task": "validation",
+      "passed": true,
+      "attempts": [
+        {
+          "passed": true,
+          "rolled": true,
+          "input_tokens": 655,
+          "usage": {
+            "completion_tokens": 445,
+            "prompt_tokens": 655,
+            "total_tokens": 1100,
+            "prompt_tokens_details": {
+              "cached_tokens": 0
+            }
+          },
+          "seconds": 6.563297245011199,
+          "feedback": ""
+        }
+      ]
+    },
+    {
+      "task": "discount",
+      "passed": true,
+      "attempts": [
+        {
+          "passed": true,
+          "rolled": true,
+          "input_tokens": 927,
+          "usage": {
+            "completion_tokens": 752,
+            "prompt_tokens": 927,
+            "total_tokens": 1679,
+            "prompt_tokens_details": {
+              "cached_tokens": 0
+            }
+          },
+          "seconds": 11.26755629098625,
+          "feedback": ""
+        }
+      ]
+    },
+    {
+      "task": "tax",
+      "passed": true,
+      "attempts": [
+        {
+          "passed": true,
+          "rolled": true,
+          "input_tokens": 1195,
+          "usage": {
+            "completion_tokens": 1012,
+            "prompt_tokens": 1195,
+            "total_tokens": 2207,
+            "prompt_tokens_details": {
+              "cached_tokens": 0
+            }
+          },
+          "seconds": 15.375996315007797,
+          "feedback": ""
+        }
+      ]
+    },
+    {
+      "task": "invoice",
+      "passed": true,
+      "attempts": [
+        {
+          "passed": true,
+          "rolled": true,
+          "input_tokens": 1504,
+          "usage": {
+            "completion_tokens": 1212,
+            "prompt_tokens": 1504,
+            "total_tokens": 2716,
+            "prompt_tokens_details": {
+              "cached_tokens": 0
+            }
+          },
+          "seconds": 18.815209811989916,
+          "feedback": ""
+        }
+      ]
+    },
+    {
+      "task": "currency",
+      "passed": true,
+      "attempts": [
+        {
+          "passed": true,
+          "rolled": true,
+          "input_tokens": 1660,
+          "usage": {
+            "completion_tokens": 1208,
+            "prompt_tokens": 1660,
+            "total_tokens": 2868,
+            "prompt_tokens_details": {
+              "cached_tokens": 0
+            }
+          },
+          "seconds": 18.956534522003494,
+          "feedback": ""
+        }
+      ]
+    },
+    {
+      "task": "format",
+      "passed": false,
+      "attempts": [
+        {
+          "passed": false,
+          "rolled": true,
+          "input_tokens": 1650,
+          "usage": {
+            "completion_tokens": 147,
+            "prompt_tokens": 1650,
+            "total_tokens": 1797,
+            "prompt_tokens_details": {
+              "cached_tokens": 0
+            }
+          },
+          "seconds": 2.813959385995986,
+          "feedback": "Traceback (most recent call last):\n  File \"/tmp/intent-sequential-kjcfz51r/verify.py\", line 6, in <module>\n    assert m.cents('1.235')==124; assert m.cents('0.10')==10\nAttributeError: module 'invoice' has no attribute 'cents'\n"
+        },
+        {
+          "passed": false,
+          "rolled": true,
+          "input_tokens": 675,
+          "usage": {
+            "completion_tokens": 147,
+            "prompt_tokens": 675,
+            "total_tokens": 822,
+            "prompt_tokens_details": {
+              "cached_tokens": 0
+            }
+          },
+          "seconds": 2.362090506008826,
+          "feedback": "Traceback (most recent call last):\n  File \"/tmp/intent-sequential-kjcfz51r/verify.py\", line 6, in <module>\n    assert m.cents('1.235')==124; assert m.cents('0.10')==10\nAttributeError: module 'invoice' has no attribute 'cents'\n"
+        },
+        {
+          "passed": false,
+          "rolled": true,
+          "input_tokens": 675,
+          "usage": {
+            "completion_tokens": 147,
+            "prompt_tokens": 675,
+            "total_tokens": 822,
+            "prompt_tokens_details": {
+              "cached_tokens": 0
+            }
+          },
+          "seconds": 2.262929552991409,
+          "feedback": "Traceback (most recent call last):\n  File \"/tmp/intent-sequential-kjcfz51r/verify.py\", line 6, in <module>\n    assert m.cents('1.235')==124; assert m.cents('0.10')==10\nAttributeError: module 'invoice' has no attribute 'cents'\n"
+        }
+      ]
+    }
+  ],
+  "final_state": {
+    "goal": {
+      "constraints": [
+        "Preserve completed functionality",
+        "Use only Python standard library",
+        "EUR is the only currency; USD is superseded"
+      ],
+      "objective": "Build and maintain the invoice Python library",
+      "success": [
+        "All cumulative acceptance tests pass"
+      ]
+    },
+    "active": [
+      {
+        "id": "format",
+        "revision": 2,
+        "status": "in_progress",
+        "title": "Implement format_money(value): nonnegative integer cents to a string with exactly two decimal places, excluding bool.",
+        "criteria": [
+          "cumulative-tests"
+        ],
+        "deps": [
+          "currency"
+        ],
+        "next_action": "Implement format_money(value): nonnegative integer cents to a string with exactly two decimal places, excluding bool."
+      }
+    ],
+    "ready": [],
+    "recent_receipts": [
+      {
+        "id": "discount",
+        "status": "completed",
+        "revision": 3
+      },
+      {
+        "id": "finite",
+        "status": "completed",
+        "revision": 3
+      },
+      {
+        "id": "invoice",
+        "status": "completed",
+        "revision": 3
+      },
+      {
+        "id": "money",
+        "status": "completed",
+        "revision": 3
+      },
+      {
+        "id": "negative",
+        "status": "completed",
+        "revision": 3
+      },
+      {
+        "id": "subtotal",
+        "status": "completed",
+        "revision": 3
+      },
+      {
+        "id": "tax",
+        "status": "completed",
+        "revision": 3
+      },
+      {
+        "id": "validation",
+        "status": "completed",
+        "revision": 3
+      }
+    ],
+    "historical_receipt_count": 9
+  },
+  "history_events": 91,
+  "memory_samples": 187,
+  "peak_combined_bytes": 6850723840,
+  "memory_violations": [],
+  "monitor_errors": [],
+  "passed": false
+}
