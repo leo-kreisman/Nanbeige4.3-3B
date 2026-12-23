@@ -51,3 +51,9 @@ A local SQLite controller, mandatory OMP hooks and a llama.cpp gateway maintain 
 - [Sequential acceptance](docs/INTENT-MEMORY-SEQUENTIAL-ACCEPTANCE.md): cumulative coding criteria and measured accounting scope.
 - [Controller operations](tools/intent_memory/README.md): state actions, hooks, checkpoint and recovery workflow.
 - [Research comparison](docs/EXTERNAL-MEMORY-16K-RESEARCH.md): source evidence and competing approaches.
+
+## Dory 2.0 4B GGUF (additional model)
+
+[Dory deployment and quantization guide](docs/DORY2-GGUF.md) covers the separate NVIDIA Dory model, pinned community IQ4/Q4/Q5/Q8 files, required llama.cpp fork, explicit loop/cache settings and the external-memory integration gates. These files do not replace Nanbeige.
+
+Latest configuration clarification: [loop caches and memory limits](docs/LOOP-CACHE-CLARIFICATIONS.md). Read this before copying cache flags between Dory and Nanbeige.
