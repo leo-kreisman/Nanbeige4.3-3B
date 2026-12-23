@@ -1,0 +1,89 @@
+{
+  "version": "1.4.2",
+  "scope": "Real upstream CLI and embedded Dolt; no model inference",
+  "checks": [
+    "dependency_blocks_future_task"
+  ],
+  "commands": [
+    {
+      "args": [
+        "init",
+        "--prefix",
+        "audit",
+        "--skip-agents",
+        "--skip-hooks",
+        "--non-interactive"
+      ],
+      "seconds": 3.5289806849323213,
+      "returncode": 0
+    },
+    {
+      "args": [
+        "create",
+        "Create schema",
+        "--json"
+      ],
+      "seconds": 0.25980940903536975,
+      "returncode": 0
+    },
+    {
+      "args": [
+        "create",
+        "Implement API",
+        "--json"
+      ],
+      "seconds": 0.27166786999441683,
+      "returncode": 0
+    },
+    {
+      "args": [
+        "dep",
+        "add",
+        "audit-1uf",
+        "audit-aor"
+      ],
+      "seconds": 0.2870983430184424,
+      "returncode": 0
+    },
+    {
+      "args": [
+        "ready",
+        "--json"
+      ],
+      "seconds": 0.15920470806304365,
+      "returncode": 0
+    },
+    {
+      "args": [
+        "update",
+        "audit-aor",
+        "--status",
+        "in_progress"
+      ],
+      "seconds": 0.2122323689982295,
+      "returncode": 0
+    },
+    {
+      "args": [
+        "close",
+        "audit-aor",
+        "--reason",
+        "Schema verified by controlled fixture"
+      ],
+      "seconds": 0.4523933329619467,
+      "returncode": 0
+    },
+    {
+      "args": [
+        "ready",
+        "--json"
+      ],
+      "seconds": 0.16914763301610947,
+      "returncode": 0
+    }
+  ],
+  "workspace": "/tmp/beads-market-yv7i9331",
+  "status": "failed",
+  "error": "",
+  "peak_child_rss_kib": 192548
+}

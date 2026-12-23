@@ -1,0 +1,15 @@
+{
+  "version": "19.8.2",
+  "scope": "Upstream SQLite facade, FTS-only, no LLM inference",
+  "checks": [
+    "updated_requirement_recalled",
+    "database_reopen_preserves_memory",
+    "separate_database_isolation",
+    "forgotten_memory_not_recalled"
+  ],
+  "defaultBankIsolation": false,
+  "fullStoredBytes": 136313,
+  "largeReplyBytes": 1303,
+  "largeReplyUnder4KB": true,
+  "status": "storage_checks_passed"
+}

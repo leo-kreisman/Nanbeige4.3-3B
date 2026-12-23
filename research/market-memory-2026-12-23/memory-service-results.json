@@ -1,0 +1,59 @@
+{
+  "version": "14.0.0",
+  "scope": "Real upstream HTTP and SQLite storage; hash embeddings only; no semantic-quality or model test",
+  "checks": [
+    "content_update_excludes_superseded_value",
+    "completed_removed_from_active_filter",
+    "completed_history_preserved",
+    "completed_history_survives_server_restart"
+  ],
+  "calls": [
+    {
+      "path": "/api/memories",
+      "seconds": 0.10333060298580676,
+      "bytes": 598
+    },
+    {
+      "path": "/api/memories/dba69dbcf6ae68b6f9424c357cd9214e780a63f080eaa8728d210e56fdbab071",
+      "seconds": 0.007900677970610559,
+      "bytes": 537
+    },
+    {
+      "path": "/api/search/by-tag",
+      "seconds": 0.006623066030442715,
+      "bytes": 675
+    },
+    {
+      "path": "/api/memories/f75b14a242e2651c29d55f6d0dfa32c474bbc3206f59ec2238e8a49b49435c73",
+      "seconds": 0.005580906057730317,
+      "bytes": 592
+    },
+    {
+      "path": "/api/search/by-tag",
+      "seconds": 0.00510547892190516,
+      "bytes": 138
+    },
+    {
+      "path": "/api/search/by-tag",
+      "seconds": 0.005284592043608427,
+      "bytes": 720
+    },
+    {
+      "path": "/api/memories",
+      "seconds": 0.028970101033337414,
+      "bytes": 132584
+    },
+    {
+      "path": "/api/search/by-tag",
+      "seconds": 0.006287022959440947,
+      "bytes": 132663
+    }
+  ],
+  "large_store_success": true,
+  "large_reply_bytes": 132702,
+  "large_reply_under_4KB": false,
+  "history_hash": "f75b14a242e2651c29d55f6d0dfa32c474bbc3206f59ec2238e8a49b49435c73",
+  "tag": "audit-eec472dff2",
+  "status": "storage_checks_passed_size_gate_failed",
+  "server_rss_kib": 127624
+}

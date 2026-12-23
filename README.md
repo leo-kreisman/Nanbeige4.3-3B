@@ -2,6 +2,10 @@
 
 Reproducible deployment workspace for macOS Apple Silicon and Linux/Windows PCs. Research checked on 2026-12-16. Documentation and scripts are in English.
 
+## External memory: third-party tools audit
+
+See the [market-tool comparison and real probes](research/market-memory-2026-12-23/README.md). Beads and Mnemopi were tested as existing MIT-licensed candidates. The earlier custom controller is experimental; this audit does not claim a completed production migration or automatic OMP context rotation.
+
 ## Recommended starting point
 
 Use the **official Q4_K_M GGUF**, native llama.cpp, one request slot, Flash Attention, Q8 KV cache and a 16K context. Compare Q6_K and the trained Q5_1 KV targets after establishing correctness. No SSD weight offloading is needed for this small model when it fits the memory allowance.

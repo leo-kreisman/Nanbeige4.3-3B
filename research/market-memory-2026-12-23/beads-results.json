@@ -1,0 +1,132 @@
+{
+  "version": "1.4.2",
+  "scope": "Real upstream CLI and embedded Dolt; no model inference",
+  "checks": [
+    "dependency_blocks_future_task",
+    "completion_removes_active_and_unlocks_next",
+    "completed_history_survives_process_restart",
+    "current_requirement_update",
+    "history_command_succeeds"
+  ],
+  "commands": [
+    {
+      "args": [
+        "init",
+        "--prefix",
+        "audit",
+        "--skip-agents",
+        "--skip-hooks",
+        "--non-interactive"
+      ],
+      "seconds": 3.302339259069413,
+      "returncode": 0
+    },
+    {
+      "args": [
+        "create",
+        "Create schema",
+        "--json"
+      ],
+      "seconds": 0.2651573750190437,
+      "returncode": 0
+    },
+    {
+      "args": [
+        "create",
+        "Implement API",
+        "--json"
+      ],
+      "seconds": 0.25350929400883615,
+      "returncode": 0
+    },
+    {
+      "args": [
+        "dep",
+        "add",
+        "audit-pja",
+        "audit-b8b"
+      ],
+      "seconds": 0.28398017899598926,
+      "returncode": 0
+    },
+    {
+      "args": [
+        "ready",
+        "--json"
+      ],
+      "seconds": 0.1595911979675293,
+      "returncode": 0
+    },
+    {
+      "args": [
+        "update",
+        "audit-b8b",
+        "--status",
+        "in_progress"
+      ],
+      "seconds": 0.2240035820286721,
+      "returncode": 0
+    },
+    {
+      "args": [
+        "close",
+        "audit-b8b",
+        "--reason",
+        "Schema verified by controlled fixture"
+      ],
+      "seconds": 0.453056151047349,
+      "returncode": 0
+    },
+    {
+      "args": [
+        "ready",
+        "--json"
+      ],
+      "seconds": 0.1537754359887913,
+      "returncode": 0
+    },
+    {
+      "args": [
+        "show",
+        "audit-b8b",
+        "--json"
+      ],
+      "seconds": 0.19335210404824466,
+      "returncode": 0
+    },
+    {
+      "args": [
+        "update",
+        "audit-pja",
+        "--description",
+        "Current requirement: service port 9553"
+      ],
+      "seconds": 0.2119655719725415,
+      "returncode": 0
+    },
+    {
+      "args": [
+        "show",
+        "audit-pja",
+        "--json"
+      ],
+      "seconds": 0.19447323493659496,
+      "returncode": 0
+    },
+    {
+      "args": [
+        "history",
+        "audit-b8b",
+        "--events",
+        "--json"
+      ],
+      "seconds": 0.12903166201431304,
+      "returncode": 0
+    }
+  ],
+  "workspace": "/tmp/beads-market-208syuwz",
+  "history_excerpt": "[\n  {\n    \"id\": \"11f6f6f2-77a4-5399-a431-1d483c8ff016\",\n    \"issue_id\": \"audit-b8b\",\n    \"event_type\": \"status_changed\",\n    \"actor\": \"unknown\",\n    \"old_value\": \"{\\\"id\\\":\\\"audit-b8b\\\",\\\"title\\\":\\\"Create schema\\\",\\\"status\\\":\\\"open\\\",\\\"priority\\\":2,\\\"issue_type\\\":\\\"task\\\",\\\"created_at\\\":\\\"2026-12-23T19:33:43Z\\\",\\\"created_by\\\":\\\"unknown\\\",\\\"updated_at\\\":\\\"2026-12-23T19:33:43Z\\\"}\",\n    \"new_value\": \"{\\\"status\\\":\\\"in_progress\\\"}\",\n    \"created_at\": \"2026-12-23T19:33:44Z\"\n  },\n  {\n    \"id\": \"8a8abe0e-f090-56f5-b680-2847498db3db\",\n    \"issue_id\": \"audit-b8b\",\n    \"event_type\": \"closed\",\n    \"actor\": \"unknown\",\n    \"old_value\": \"\",\n    \"new_value\": \"Schema verified by controlled fixture\",\n    \"created_at\": \"2026-12-23T19:33:44Z\"\n  },\n  {\n    \"id\": \"3215ab6f-af2c-55b7-bdd1-16596e2547d1\",\n    \"issue_id\": \"audit-b8b\",\n    \"event_type\": \"created\",\n    \"actor\": \"unknown\",\n    \"old_value\": \"\",\n    \"new_value\": \"\",\n    \"created_at\": \"2026-12-23T19:33:43Z\"\n  }\n]\n",
+  "status": "passed",
+  "peak_child_rss_kib": 188684,
+  "prime_bytes": 5915
+}

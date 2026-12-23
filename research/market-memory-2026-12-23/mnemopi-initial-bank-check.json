@@ -1,0 +1,10 @@
+{
+  "version": "19.8.2",
+  "scope": "Upstream SQLite facade, FTS-only, no LLM inference",
+  "checks": [
+    "updated_requirement_recalled",
+    "database_reopen_preserves_memory"
+  ],
+  "status": "failed",
+  "error": "AssertionError [ERR_ASSERTION]: false == true"
+}

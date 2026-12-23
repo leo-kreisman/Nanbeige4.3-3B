@@ -1,0 +1,155 @@
+{
+  "captured_unix": 1798054351.8450475,
+  "top_rss": [
+    {
+      "pid": 2719115,
+      "name": "ChatGPT",
+      "rss_kib": 2694036,
+      "swap_kib": 68864
+    },
+    {
+      "pid": 15567,
+      "name": "java",
+      "rss_kib": 2482944,
+      "swap_kib": 2044544
+    },
+    {
+      "pid": 6498,
+      "name": "java",
+      "rss_kib": 1360876,
+      "swap_kib": 1263832
+    },
+    {
+      "pid": 20109,
+      "name": "java",
+      "rss_kib": 1061932,
+      "swap_kib": 224384
+    },
+    {
+      "pid": 19353,
+      "name": "python3",
+      "rss_kib": 1031824,
+      "swap_kib": 338560
+    },
+    {
+      "pid": 178086,
+      "name": "firefox-bin",
+      "rss_kib": 830536,
+      "swap_kib": 327152
+    },
+    {
+      "pid": 1447,
+      "name": "MainThread",
+      "rss_kib": 575476,
+      "swap_kib": 122700
+    },
+    {
+      "pid": 2720179,
+      "name": "ChatGPT",
+      "rss_kib": 558024,
+      "swap_kib": 27004
+    },
+    {
+      "pid": 11746,
+      "name": "gnome-shell",
+      "rss_kib": 498336,
+      "swap_kib": 105600
+    },
+    {
+      "pid": 3456480,
+      "name": "chrome",
+      "rss_kib": 491944,
+      "swap_kib": 10256
+    },
+    {
+      "pid": 25738,
+      "name": "chrome",
+      "rss_kib": 464980,
+      "swap_kib": 66468
+    },
+    {
+      "pid": 22404,
+      "name": "io.elementary.a",
+      "rss_kib": 449024,
+      "swap_kib": 1089280
+    }
+  ],
+  "top_swap": [
+    {
+      "pid": 15567,
+      "name": "java",
+      "rss_kib": 2482944,
+      "swap_kib": 2044544
+    },
+    {
+      "pid": 6498,
+      "name": "java",
+      "rss_kib": 1360876,
+      "swap_kib": 1263832
+    },
+    {
+      "pid": 22404,
+      "name": "io.elementary.a",
+      "rss_kib": 449024,
+      "swap_kib": 1089280
+    },
+    {
+      "pid": 19352,
+      "name": "python3",
+      "rss_kib": 10536,
+      "swap_kib": 1056000
+    },
+    {
+      "pid": 19343,
+      "name": "python3",
+      "rss_kib": 8936,
+      "swap_kib": 866432
+    },
+    {
+      "pid": 19341,
+      "name": "python3",
+      "rss_kib": 3760,
+      "swap_kib": 763264
+    },
+    {
+      "pid": 16113,
+      "name": "pt_main_thread",
+      "rss_kib": 4348,
+      "swap_kib": 449536
+    },
+    {
+      "pid": 8090,
+      "name": "pt_main_thread",
+      "rss_kib": 8232,
+      "swap_kib": 445952
+    },
+    {
+      "pid": 2719133,
+      "name": "codex",
+      "rss_kib": 255864,
+      "swap_kib": 428512
+    },
+    {
+      "pid": 8626,
+      "name": "pt_main_thread",
+      "rss_kib": 4364,
+      "swap_kib": 425472
+    },
+    {
+      "pid": 7060,
+      "name": "java",
+      "rss_kib": 333956,
+      "swap_kib": 413056
+    },
+    {
+      "pid": 19763,
+      "name": "pt_main_thread",
+      "rss_kib": 32828,
+      "swap_kib": 404096
+    }
+  ],
+  "memory_pressure": "some avg10=0.00 avg60=0.00 avg300=0.00 total=37021732\nfull avg10=0.00 avg60=0.00 avg300=0.00 total=36846685\n",
+  "memory": "               total        used        free      shared  buff/cache   available\nMem:     67340906496 28282691584  2686803968   378089472 36371410944 33574977536\nSwap:    21474299904 18402807808  3071492096\n",
+  "gpu": "name, utilization.gpu [%], memory.used [MiB], memory.total [MiB], temperature.gpu, power.draw [W]\nNVIDIA GeForce RTX 5060 Ti, 9 %, 4900 MiB, 16311 MiB, 48, 20.70 W\nNVIDIA GeForce RTX 5060 Ti, 0 %, 169 MiB, 16311 MiB, 43, 10.39 W\n",
+  "finding": "App-owned git add was reading large model transport parts under JEV_experiment/results/edge0-35b-github-mirror/assets and using approximately one CPU core. Its scheduling priority was reduced to nice 15; it was not terminated."
+}
