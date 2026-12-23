@@ -1,0 +1,209 @@
+{
+  "url": "https://github.com/leo-kreisman/Nanbeige4.3-3B/releases/tag/dory2-4b-gguf-v1",
+  "assets": [
+    {
+      "name": "DORY2-GGUF.md",
+      "size": 10256,
+      "digest": "sha256:1b2fc41a0eb68931acc7c9fcc56c363fde40017676ed33893a00682bec7ec197",
+      "browser_download_url": "https://github.com/leo-kreisman/Nanbeige4.3-3B/releases/download/dory2-4b-gguf-v1/DORY2-GGUF.md"
+    },
+    {
+      "name": "manifest.json",
+      "size": 7315,
+      "digest": "sha256:85f4b2724bf37c20b60aa028e18d5b23c12ffbef59b728f3d43bd49d5b0e780e",
+      "browser_download_url": "https://github.com/leo-kreisman/Nanbeige4.3-3B/releases/download/dory2-4b-gguf-v1/manifest.json"
+    },
+    {
+      "name": "MODEL-LICENSE.txt",
+      "size": 2619,
+      "digest": "sha256:2ab44b68365473c112f5092211a38f231cb23e50de68b75a13369adbd76a74df",
+      "browser_download_url": "https://github.com/leo-kreisman/Nanbeige4.3-3B/releases/download/dory2-4b-gguf-v1/MODEL-LICENSE.txt"
+    },
+    {
+      "name": "NVIDIA-MODEL-CARD.md",
+      "size": 75846,
+      "digest": "sha256:fdf71d67c6b1e7409eed9fb09a2426666f5cae4034a123ba03ee20275091355d",
+      "browser_download_url": "https://github.com/leo-kreisman/Nanbeige4.3-3B/releases/download/dory2-4b-gguf-v1/NVIDIA-MODEL-CARD.md"
+    },
+    {
+      "name": "NVIDIA-Nemotron-Labs-Dory2.0-4B-BF16-SB-IQ4_XS.gguf.part001",
+      "size": 536870912,
+      "digest": "sha256:0dfb117b88968f642aefd90f8efb26f5111cb9d7fb0de2cfe16dc61c0aeea662",
+      "browser_download_url": "https://github.com/leo-kreisman/Nanbeige4.3-3B/releases/download/dory2-4b-gguf-v1/NVIDIA-Nemotron-Labs-Dory2.0-4B-BF16-SB-IQ4_XS.gguf.part001"
+    },
+    {
+      "name": "NVIDIA-Nemotron-Labs-Dory2.0-4B-BF16-SB-IQ4_XS.gguf.part002",
+      "size": 536870912,
+      "digest": "sha256:15898cec4f9a18ccbbb9cd95c2d183bdad11d5d97931c6d64d14eb334c8b7317",
+      "browser_download_url": "https://github.com/leo-kreisman/Nanbeige4.3-3B/releases/download/dory2-4b-gguf-v1/NVIDIA-Nemotron-Labs-Dory2.0-4B-BF16-SB-IQ4_XS.gguf.part002"
+    },
+    {
+      "name": "NVIDIA-Nemotron-Labs-Dory2.0-4B-BF16-SB-IQ4_XS.gguf.part003",
+      "size": 536870912,
+      "digest": "sha256:74adc9457688d35a5762f6c0bef331b32af189a34ab2e81cbbe6423d765bd6cb",
+      "browser_download_url": "https://github.com/leo-kreisman/Nanbeige4.3-3B/releases/download/dory2-4b-gguf-v1/NVIDIA-Nemotron-Labs-Dory2.0-4B-BF16-SB-IQ4_XS.gguf.part003"
+    },
+    {
+      "name": "NVIDIA-Nemotron-Labs-Dory2.0-4B-BF16-SB-IQ4_XS.gguf.part004",
+      "size": 536870912,
+      "digest": "sha256:3e735c8bd478579279314e7f926f930dedf46d6c69f2e972852bdd804634738e",
+      "browser_download_url": "https://github.com/leo-kreisman/Nanbeige4.3-3B/releases/download/dory2-4b-gguf-v1/NVIDIA-Nemotron-Labs-Dory2.0-4B-BF16-SB-IQ4_XS.gguf.part004"
+    },
+    {
+      "name": "NVIDIA-Nemotron-Labs-Dory2.0-4B-BF16-SB-IQ4_XS.gguf.part005",
+      "size": 536870912,
+      "digest": "sha256:cef1653e8f20476e9dab617167986440265d82787c0683abba50bfa1a3dae497",
+      "browser_download_url": "https://github.com/leo-kreisman/Nanbeige4.3-3B/releases/download/dory2-4b-gguf-v1/NVIDIA-Nemotron-Labs-Dory2.0-4B-BF16-SB-IQ4_XS.gguf.part005"
+    },
+    {
+      "name": "NVIDIA-Nemotron-Labs-Dory2.0-4B-BF16-SB-IQ4_XS.gguf.part006",
+      "size": 15809760,
+      "digest": "sha256:1696b950ab34aab3186763a59446f321130dbd3bd1afc24ddcd95de4f149c82a",
+      "browser_download_url": "https://github.com/leo-kreisman/Nanbeige4.3-3B/releases/download/dory2-4b-gguf-v1/NVIDIA-Nemotron-Labs-Dory2.0-4B-BF16-SB-IQ4_XS.gguf.part006"
+    },
+    {
+      "name": "NVIDIA-Nemotron-Labs-Dory2.0-4B-BF16-SB-Q4_K_XL.gguf.part001",
+      "size": 536870912,
+      "digest": "sha256:76ff26fd081bd56f9e352876a7467eab40e8578559dc73bf5929c33254e6e111",
+      "browser_download_url": "https://github.com/leo-kreisman/Nanbeige4.3-3B/releases/download/dory2-4b-gguf-v1/NVIDIA-Nemotron-Labs-Dory2.0-4B-BF16-SB-Q4_K_XL.gguf.part001"
+    },
+    {
+      "name": "NVIDIA-Nemotron-Labs-Dory2.0-4B-BF16-SB-Q4_K_XL.gguf.part002",
+      "size": 536870912,
+      "digest": "sha256:1b5b66cc78b7c18c26b3cd216516e2d19de37257e99184bfe694297e2eda928e",
+      "browser_download_url": "https://github.com/leo-kreisman/Nanbeige4.3-3B/releases/download/dory2-4b-gguf-v1/NVIDIA-Nemotron-Labs-Dory2.0-4B-BF16-SB-Q4_K_XL.gguf.part002"
+    },
+    {
+      "name": "NVIDIA-Nemotron-Labs-Dory2.0-4B-BF16-SB-Q4_K_XL.gguf.part003",
+      "size": 536870912,
+      "digest": "sha256:2a5827b7d8647d4e8e8fc6ac7042996e24e8a2b765d96e1628d84322102f8ca4",
+      "browser_download_url": "https://github.com/leo-kreisman/Nanbeige4.3-3B/releases/download/dory2-4b-gguf-v1/NVIDIA-Nemotron-Labs-Dory2.0-4B-BF16-SB-Q4_K_XL.gguf.part003"
+    },
+    {
+      "name": "NVIDIA-Nemotron-Labs-Dory2.0-4B-BF16-SB-Q4_K_XL.gguf.part004",
+      "size": 536870912,
+      "digest": "sha256:bbf36c3ec90e6e4f6ec8ab52fddbd312669dc54d47a20fd2bc40286688695e38",
+      "browser_download_url": "https://github.com/leo-kreisman/Nanbeige4.3-3B/releases/download/dory2-4b-gguf-v1/NVIDIA-Nemotron-Labs-Dory2.0-4B-BF16-SB-Q4_K_XL.gguf.part004"
+    },
+    {
+      "name": "NVIDIA-Nemotron-Labs-Dory2.0-4B-BF16-SB-Q4_K_XL.gguf.part005",
+      "size": 536870912,
+      "digest": "sha256:28d67f7072c8701e5ac6a7d3a6b9c08356f3a6707a5e7a81f42079730c66548f",
+      "browser_download_url": "https://github.com/leo-kreisman/Nanbeige4.3-3B/releases/download/dory2-4b-gguf-v1/NVIDIA-Nemotron-Labs-Dory2.0-4B-BF16-SB-Q4_K_XL.gguf.part005"
+    },
+    {
+      "name": "NVIDIA-Nemotron-Labs-Dory2.0-4B-BF16-SB-Q4_K_XL.gguf.part006",
+      "size": 337706208,
+      "digest": "sha256:9026b831d6781cbca074fa7ab9cb75e3f7352cf2e0179bf53b330437792e3328",
+      "browser_download_url": "https://github.com/leo-kreisman/Nanbeige4.3-3B/releases/download/dory2-4b-gguf-v1/NVIDIA-Nemotron-Labs-Dory2.0-4B-BF16-SB-Q4_K_XL.gguf.part006"
+    },
+    {
+      "name": "NVIDIA-Nemotron-Labs-Dory2.0-4B-BF16-SB-Q5_K_XL.gguf.part001",
+      "size": 536870912,
+      "digest": "sha256:23bd6a5139ea1a139df1f6c3d06f76074d2faa9b3be4a9032e534cc82167b491",
+      "browser_download_url": "https://github.com/leo-kreisman/Nanbeige4.3-3B/releases/download/dory2-4b-gguf-v1/NVIDIA-Nemotron-Labs-Dory2.0-4B-BF16-SB-Q5_K_XL.gguf.part001"
+    },
+    {
+      "name": "NVIDIA-Nemotron-Labs-Dory2.0-4B-BF16-SB-Q5_K_XL.gguf.part002",
+      "size": 536870912,
+      "digest": "sha256:82da7f65daf99afaf2e25860789653f824aedef3ca614f8cdc76ebcaba620a52",
+      "browser_download_url": "https://github.com/leo-kreisman/Nanbeige4.3-3B/releases/download/dory2-4b-gguf-v1/NVIDIA-Nemotron-Labs-Dory2.0-4B-BF16-SB-Q5_K_XL.gguf.part002"
+    },
+    {
+      "name": "NVIDIA-Nemotron-Labs-Dory2.0-4B-BF16-SB-Q5_K_XL.gguf.part003",
+      "size": 536870912,
+      "digest": "sha256:f61e61faf0dcb8eeb1c955438651e7bf5615080ac062c634fe89bc621f5c0504",
+      "browser_download_url": "https://github.com/leo-kreisman/Nanbeige4.3-3B/releases/download/dory2-4b-gguf-v1/NVIDIA-Nemotron-Labs-Dory2.0-4B-BF16-SB-Q5_K_XL.gguf.part003"
+    },
+    {
+      "name": "NVIDIA-Nemotron-Labs-Dory2.0-4B-BF16-SB-Q5_K_XL.gguf.part004",
+      "size": 536870912,
+      "digest": "sha256:6c790255dc7232f8dc81058badca379b356776c6f7d24722c06140146c692d26",
+      "browser_download_url": "https://github.com/leo-kreisman/Nanbeige4.3-3B/releases/download/dory2-4b-gguf-v1/NVIDIA-Nemotron-Labs-Dory2.0-4B-BF16-SB-Q5_K_XL.gguf.part004"
+    },
+    {
+      "name": "NVIDIA-Nemotron-Labs-Dory2.0-4B-BF16-SB-Q5_K_XL.gguf.part005",
+      "size": 536870912,
+      "digest": "sha256:d783fe5db844af88fa6ab5da391f3a257cda038d2305c3d2f99564515021d728",
+      "browser_download_url": "https://github.com/leo-kreisman/Nanbeige4.3-3B/releases/download/dory2-4b-gguf-v1/NVIDIA-Nemotron-Labs-Dory2.0-4B-BF16-SB-Q5_K_XL.gguf.part005"
+    },
+    {
+      "name": "NVIDIA-Nemotron-Labs-Dory2.0-4B-BF16-SB-Q5_K_XL.gguf.part006",
+      "size": 536870912,
+      "digest": "sha256:ce09f7d5a5f1abceb8f7bd82ff6f76e1ff4b921f6cf9f4906f8644b26c418ef0",
+      "browser_download_url": "https://github.com/leo-kreisman/Nanbeige4.3-3B/releases/download/dory2-4b-gguf-v1/NVIDIA-Nemotron-Labs-Dory2.0-4B-BF16-SB-Q5_K_XL.gguf.part006"
+    },
+    {
+      "name": "NVIDIA-Nemotron-Labs-Dory2.0-4B-BF16-SB-Q5_K_XL.gguf.part007",
+      "size": 116587744,
+      "digest": "sha256:a493940eb48899471b757a0ea501813ffe7cac6422a236e5d450149e404e1fff",
+      "browser_download_url": "https://github.com/leo-kreisman/Nanbeige4.3-3B/releases/download/dory2-4b-gguf-v1/NVIDIA-Nemotron-Labs-Dory2.0-4B-BF16-SB-Q5_K_XL.gguf.part007"
+    },
+    {
+      "name": "NVIDIA-Nemotron-Labs-Dory2.0-4B-BF16-SB-Q8_0.gguf.part001",
+      "size": 536870912,
+      "digest": "sha256:1628ab1d8d12ae6b5142b78af49cfdc342c4405994b64daf7d779bdf128437b7",
+      "browser_download_url": "https://github.com/leo-kreisman/Nanbeige4.3-3B/releases/download/dory2-4b-gguf-v1/NVIDIA-Nemotron-Labs-Dory2.0-4B-BF16-SB-Q8_0.gguf.part001"
+    },
+    {
+      "name": "NVIDIA-Nemotron-Labs-Dory2.0-4B-BF16-SB-Q8_0.gguf.part002",
+      "size": 536870912,
+      "digest": "sha256:104595a1393306082e811d6d3420afda34f3cfaa7ee195bdcb7e0f228576ab5b",
+      "browser_download_url": "https://github.com/leo-kreisman/Nanbeige4.3-3B/releases/download/dory2-4b-gguf-v1/NVIDIA-Nemotron-Labs-Dory2.0-4B-BF16-SB-Q8_0.gguf.part002"
+    },
+    {
+      "name": "NVIDIA-Nemotron-Labs-Dory2.0-4B-BF16-SB-Q8_0.gguf.part003",
+      "size": 536870912,
+      "digest": "sha256:4f29a41192a11705cc19fdc7a6403417534752c210320d5555f823e403ad23fb",
+      "browser_download_url": "https://github.com/leo-kreisman/Nanbeige4.3-3B/releases/download/dory2-4b-gguf-v1/NVIDIA-Nemotron-Labs-Dory2.0-4B-BF16-SB-Q8_0.gguf.part003"
+    },
+    {
+      "name": "NVIDIA-Nemotron-Labs-Dory2.0-4B-BF16-SB-Q8_0.gguf.part004",
+      "size": 536870912,
+      "digest": "sha256:a96034068787af6925dc17f1eff23a64d90b963875f66f898cc81fbb235dbe02",
+      "browser_download_url": "https://github.com/leo-kreisman/Nanbeige4.3-3B/releases/download/dory2-4b-gguf-v1/NVIDIA-Nemotron-Labs-Dory2.0-4B-BF16-SB-Q8_0.gguf.part004"
+    },
+    {
+      "name": "NVIDIA-Nemotron-Labs-Dory2.0-4B-BF16-SB-Q8_0.gguf.part005",
+      "size": 536870912,
+      "digest": "sha256:532992db32836626297726beff53e6b22135b6f7c99b304cc67a864347d7d2f0",
+      "browser_download_url": "https://github.com/leo-kreisman/Nanbeige4.3-3B/releases/download/dory2-4b-gguf-v1/NVIDIA-Nemotron-Labs-Dory2.0-4B-BF16-SB-Q8_0.gguf.part005"
+    },
+    {
+      "name": "NVIDIA-Nemotron-Labs-Dory2.0-4B-BF16-SB-Q8_0.gguf.part006",
+      "size": 536870912,
+      "digest": "sha256:dfe00713c544984d916e7d2979f61690b96d146b46eb5a69f15cf7a4f73c5fbd",
+      "browser_download_url": "https://github.com/leo-kreisman/Nanbeige4.3-3B/releases/download/dory2-4b-gguf-v1/NVIDIA-Nemotron-Labs-Dory2.0-4B-BF16-SB-Q8_0.gguf.part006"
+    },
+    {
+      "name": "NVIDIA-Nemotron-Labs-Dory2.0-4B-BF16-SB-Q8_0.gguf.part007",
+      "size": 536870912,
+      "digest": "sha256:aac1c1993ed21a163fd7f2915bd0f9b49083f0e1a3709ae684de7592c2ad6a34",
+      "browser_download_url": "https://github.com/leo-kreisman/Nanbeige4.3-3B/releases/download/dory2-4b-gguf-v1/NVIDIA-Nemotron-Labs-Dory2.0-4B-BF16-SB-Q8_0.gguf.part007"
+    },
+    {
+      "name": "NVIDIA-Nemotron-Labs-Dory2.0-4B-BF16-SB-Q8_0.gguf.part008",
+      "size": 536870912,
+      "digest": "sha256:ab8b1f24e3dac409bccf2bf04b1b470969bf01898442ed91ba59e3b434786bac",
+      "browser_download_url": "https://github.com/leo-kreisman/Nanbeige4.3-3B/releases/download/dory2-4b-gguf-v1/NVIDIA-Nemotron-Labs-Dory2.0-4B-BF16-SB-Q8_0.gguf.part008"
+    },
+    {
+      "name": "NVIDIA-Nemotron-Labs-Dory2.0-4B-BF16-SB-Q8_0.gguf.part009",
+      "size": 96763104,
+      "digest": "sha256:492f7cbace682983f8500e112b68586b81d5a1319e48858115bad5acf0cdd904",
+      "browser_download_url": "https://github.com/leo-kreisman/Nanbeige4.3-3B/releases/download/dory2-4b-gguf-v1/NVIDIA-Nemotron-Labs-Dory2.0-4B-BF16-SB-Q8_0.gguf.part009"
+    },
+    {
+      "name": "QUANTIZER-MODEL-CARD.md",
+      "size": 8427,
+      "digest": "sha256:32920134ebefb57d4a1772bba64fec81af8eb2ef60c84af9790dc968ff84af65",
+      "browser_download_url": "https://github.com/leo-kreisman/Nanbeige4.3-3B/releases/download/dory2-4b-gguf-v1/QUANTIZER-MODEL-CARD.md"
+    },
+    {
+      "name": "reconstruct_dory2.py",
+      "size": 1118,
+      "digest": "sha256:f709f9fbec74791c0fb8633e5028b745a26a485a134598c10a54657073f42c67",
+      "browser_download_url": "https://github.com/leo-kreisman/Nanbeige4.3-3B/releases/download/dory2-4b-gguf-v1/reconstruct_dory2.py"
+    }
+  ]
+}

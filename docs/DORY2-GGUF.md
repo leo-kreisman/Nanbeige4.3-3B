@@ -96,3 +96,7 @@ The mirror preserves OpenMDW-1.1 and both model cards as notices of origin. Quan
 ### Optional resumable range transport
 
 If the normal Hugging Face transfer is slow, scripts/download_dory2_ranges.py downloads exact 64 MiB HTTP ranges with bounded parallelism, validates Content-Range and final publisher SHA-256, and reuses completed range files on restart. It requires additional disk space for ranges plus reconstructed models. Run only one transport for these files at a time. Partial ranges are retried; no file is accepted solely by size.
+
+## Publication verification
+
+The dedicated release is public. Delivery contains four verified model files totaling 13,451,768,704 bytes, split into 28 numbered byte parts, plus six supporting assets. configs/dory2/release-manifest.json records all reconstruction hashes; configs/dory2/publication-receipt.json records the GitHub asset URLs, sizes and digests. Public access and the downloadable manifest were independently checked after publication. Download only the parts belonging to the desired variant; the parts are transport fragments, not directly loadable GGUF model shards. Reconstruct and verify the complete GGUF before launching llama.cpp.

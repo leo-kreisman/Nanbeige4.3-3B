@@ -20,7 +20,9 @@ def api(path,data=None,method=None):
 try:release=api('/releases/tags/'+TAG)
 except urllib.error.HTTPError as e:
  if e.code!=404:raise
- release=api('/releases',{'tag_name':TAG,'name':'Dory 2.0 4B — IQ4, Q4, Q5 and Q8 GGUF','draft':True,'make_latest':'false','body':'NVIDIA Dory 2.0 4B, community SuperBolt quantizations mirrored without modification. OpenMDW-1.1 license and origin notices included. Download the numbered chunks for ONE variant, manifest.json and reconstruct_dory2.py. See docs/DORY2-GGUF.md for the required Dory-enabled llama.cpp build and loop/cache settings. No Mac throughput claim. Source revision: '+lock['revision']})
+ candidates=api('/releases?per_page=100')
+ prior=next((r for r in candidates if r['tag_name']==TAG),None)
+ release=prior or api('/releases',{'tag_name':TAG,'name':'Dory 2.0 4B — IQ4, Q4, Q5 and Q8 GGUF','draft':True,'make_latest':'false','body':'NVIDIA Dory 2.0 4B, community SuperBolt quantizations mirrored without modification. OpenMDW-1.1 license and origin notices included. Download the numbered chunks for ONE variant, manifest.json and reconstruct_dory2.py. See docs/DORY2-GGUF.md for the required Dory-enabled llama.cpp build and loop/cache settings. No Mac throughput claim. Source revision: '+lock['revision']})
 existing={a['name']:a for a in api('/releases/'+str(release['id'])+'/assets?per_page=100')}
 def upload(path):
  digest='sha256:'+sha(path);old=existing.get(path.name)

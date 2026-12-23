@@ -1,0 +1,177 @@
+{
+  "source": "superbolt-labs/NVIDIA-Nemotron-Labs-Dory2.0-4B-BF16-GGUF",
+  "revision": "b8f8a14da6ab9f668ac4a5c6ad83e80a304334d2",
+  "license": "OpenMDW-1.1",
+  "upstream": "nvidia/NVIDIA-Nemotron-Labs-Dory2.0-4B-BF16",
+  "files": [
+    {
+      "filename": "NVIDIA-Nemotron-Labs-Dory2.0-4B-BF16-SB-IQ4_XS.gguf",
+      "bytes": 2700164320,
+      "sha256": "013902e22a6bdee7aaa6086623fa58b08ccf0446764091c9268edea14408d63d",
+      "parts": [
+        {
+          "name": "NVIDIA-Nemotron-Labs-Dory2.0-4B-BF16-SB-IQ4_XS.gguf.part001",
+          "bytes": 536870912,
+          "sha256": "0dfb117b88968f642aefd90f8efb26f5111cb9d7fb0de2cfe16dc61c0aeea662"
+        },
+        {
+          "name": "NVIDIA-Nemotron-Labs-Dory2.0-4B-BF16-SB-IQ4_XS.gguf.part002",
+          "bytes": 536870912,
+          "sha256": "15898cec4f9a18ccbbb9cd95c2d183bdad11d5d97931c6d64d14eb334c8b7317"
+        },
+        {
+          "name": "NVIDIA-Nemotron-Labs-Dory2.0-4B-BF16-SB-IQ4_XS.gguf.part003",
+          "bytes": 536870912,
+          "sha256": "74adc9457688d35a5762f6c0bef331b32af189a34ab2e81cbbe6423d765bd6cb"
+        },
+        {
+          "name": "NVIDIA-Nemotron-Labs-Dory2.0-4B-BF16-SB-IQ4_XS.gguf.part004",
+          "bytes": 536870912,
+          "sha256": "3e735c8bd478579279314e7f926f930dedf46d6c69f2e972852bdd804634738e"
+        },
+        {
+          "name": "NVIDIA-Nemotron-Labs-Dory2.0-4B-BF16-SB-IQ4_XS.gguf.part005",
+          "bytes": 536870912,
+          "sha256": "cef1653e8f20476e9dab617167986440265d82787c0683abba50bfa1a3dae497"
+        },
+        {
+          "name": "NVIDIA-Nemotron-Labs-Dory2.0-4B-BF16-SB-IQ4_XS.gguf.part006",
+          "bytes": 15809760,
+          "sha256": "1696b950ab34aab3186763a59446f321130dbd3bd1afc24ddcd95de4f149c82a"
+        }
+      ]
+    },
+    {
+      "filename": "NVIDIA-Nemotron-Labs-Dory2.0-4B-BF16-SB-Q4_K_XL.gguf",
+      "bytes": 3022060768,
+      "sha256": "a49245adf827bad78cc9890c2339aa0afe8e99d92f8ec7c62d04bf2c9c01cc5b",
+      "parts": [
+        {
+          "name": "NVIDIA-Nemotron-Labs-Dory2.0-4B-BF16-SB-Q4_K_XL.gguf.part001",
+          "bytes": 536870912,
+          "sha256": "76ff26fd081bd56f9e352876a7467eab40e8578559dc73bf5929c33254e6e111"
+        },
+        {
+          "name": "NVIDIA-Nemotron-Labs-Dory2.0-4B-BF16-SB-Q4_K_XL.gguf.part002",
+          "bytes": 536870912,
+          "sha256": "1b5b66cc78b7c18c26b3cd216516e2d19de37257e99184bfe694297e2eda928e"
+        },
+        {
+          "name": "NVIDIA-Nemotron-Labs-Dory2.0-4B-BF16-SB-Q4_K_XL.gguf.part003",
+          "bytes": 536870912,
+          "sha256": "2a5827b7d8647d4e8e8fc6ac7042996e24e8a2b765d96e1628d84322102f8ca4"
+        },
+        {
+          "name": "NVIDIA-Nemotron-Labs-Dory2.0-4B-BF16-SB-Q4_K_XL.gguf.part004",
+          "bytes": 536870912,
+          "sha256": "bbf36c3ec90e6e4f6ec8ab52fddbd312669dc54d47a20fd2bc40286688695e38"
+        },
+        {
+          "name": "NVIDIA-Nemotron-Labs-Dory2.0-4B-BF16-SB-Q4_K_XL.gguf.part005",
+          "bytes": 536870912,
+          "sha256": "28d67f7072c8701e5ac6a7d3a6b9c08356f3a6707a5e7a81f42079730c66548f"
+        },
+        {
+          "name": "NVIDIA-Nemotron-Labs-Dory2.0-4B-BF16-SB-Q4_K_XL.gguf.part006",
+          "bytes": 337706208,
+          "sha256": "9026b831d6781cbca074fa7ab9cb75e3f7352cf2e0179bf53b330437792e3328"
+        }
+      ]
+    },
+    {
+      "filename": "NVIDIA-Nemotron-Labs-Dory2.0-4B-BF16-SB-Q5_K_XL.gguf",
+      "bytes": 3337813216,
+      "sha256": "293fb61210a4413f787990f69c0349bd6537ff9fbc4c2f7083c24abd7c5608a4",
+      "parts": [
+        {
+          "name": "NVIDIA-Nemotron-Labs-Dory2.0-4B-BF16-SB-Q5_K_XL.gguf.part001",
+          "bytes": 536870912,
+          "sha256": "23bd6a5139ea1a139df1f6c3d06f76074d2faa9b3be4a9032e534cc82167b491"
+        },
+        {
+          "name": "NVIDIA-Nemotron-Labs-Dory2.0-4B-BF16-SB-Q5_K_XL.gguf.part002",
+          "bytes": 536870912,
+          "sha256": "82da7f65daf99afaf2e25860789653f824aedef3ca614f8cdc76ebcaba620a52"
+        },
+        {
+          "name": "NVIDIA-Nemotron-Labs-Dory2.0-4B-BF16-SB-Q5_K_XL.gguf.part003",
+          "bytes": 536870912,
+          "sha256": "f61e61faf0dcb8eeb1c955438651e7bf5615080ac062c634fe89bc621f5c0504"
+        },
+        {
+          "name": "NVIDIA-Nemotron-Labs-Dory2.0-4B-BF16-SB-Q5_K_XL.gguf.part004",
+          "bytes": 536870912,
+          "sha256": "6c790255dc7232f8dc81058badca379b356776c6f7d24722c06140146c692d26"
+        },
+        {
+          "name": "NVIDIA-Nemotron-Labs-Dory2.0-4B-BF16-SB-Q5_K_XL.gguf.part005",
+          "bytes": 536870912,
+          "sha256": "d783fe5db844af88fa6ab5da391f3a257cda038d2305c3d2f99564515021d728"
+        },
+        {
+          "name": "NVIDIA-Nemotron-Labs-Dory2.0-4B-BF16-SB-Q5_K_XL.gguf.part006",
+          "bytes": 536870912,
+          "sha256": "ce09f7d5a5f1abceb8f7bd82ff6f76e1ff4b921f6cf9f4906f8644b26c418ef0"
+        },
+        {
+          "name": "NVIDIA-Nemotron-Labs-Dory2.0-4B-BF16-SB-Q5_K_XL.gguf.part007",
+          "bytes": 116587744,
+          "sha256": "a493940eb48899471b757a0ea501813ffe7cac6422a236e5d450149e404e1fff"
+        }
+      ]
+    },
+    {
+      "filename": "NVIDIA-Nemotron-Labs-Dory2.0-4B-BF16-SB-Q8_0.gguf",
+      "bytes": 4391730400,
+      "sha256": "fb11d6e1d9310cac091efb979a2477b2cd3144517cf55bccb12617ef803f951d",
+      "parts": [
+        {
+          "name": "NVIDIA-Nemotron-Labs-Dory2.0-4B-BF16-SB-Q8_0.gguf.part001",
+          "bytes": 536870912,
+          "sha256": "1628ab1d8d12ae6b5142b78af49cfdc342c4405994b64daf7d779bdf128437b7"
+        },
+        {
+          "name": "NVIDIA-Nemotron-Labs-Dory2.0-4B-BF16-SB-Q8_0.gguf.part002",
+          "bytes": 536870912,
+          "sha256": "104595a1393306082e811d6d3420afda34f3cfaa7ee195bdcb7e0f228576ab5b"
+        },
+        {
+          "name": "NVIDIA-Nemotron-Labs-Dory2.0-4B-BF16-SB-Q8_0.gguf.part003",
+          "bytes": 536870912,
+          "sha256": "4f29a41192a11705cc19fdc7a6403417534752c210320d5555f823e403ad23fb"
+        },
+        {
+          "name": "NVIDIA-Nemotron-Labs-Dory2.0-4B-BF16-SB-Q8_0.gguf.part004",
+          "bytes": 536870912,
+          "sha256": "a96034068787af6925dc17f1eff23a64d90b963875f66f898cc81fbb235dbe02"
+        },
+        {
+          "name": "NVIDIA-Nemotron-Labs-Dory2.0-4B-BF16-SB-Q8_0.gguf.part005",
+          "bytes": 536870912,
+          "sha256": "532992db32836626297726beff53e6b22135b6f7c99b304cc67a864347d7d2f0"
+        },
+        {
+          "name": "NVIDIA-Nemotron-Labs-Dory2.0-4B-BF16-SB-Q8_0.gguf.part006",
+          "bytes": 536870912,
+          "sha256": "dfe00713c544984d916e7d2979f61690b96d146b46eb5a69f15cf7a4f73c5fbd"
+        },
+        {
+          "name": "NVIDIA-Nemotron-Labs-Dory2.0-4B-BF16-SB-Q8_0.gguf.part007",
+          "bytes": 536870912,
+          "sha256": "aac1c1993ed21a163fd7f2915bd0f9b49083f0e1a3709ae684de7592c2ad6a34"
+        },
+        {
+          "name": "NVIDIA-Nemotron-Labs-Dory2.0-4B-BF16-SB-Q8_0.gguf.part008",
+          "bytes": 536870912,
+          "sha256": "ab8b1f24e3dac409bccf2bf04b1b470969bf01898442ed91ba59e3b434786bac"
+        },
+        {
+          "name": "NVIDIA-Nemotron-Labs-Dory2.0-4B-BF16-SB-Q8_0.gguf.part009",
+          "bytes": 96763104,
+          "sha256": "492f7cbace682983f8500e112b68586b81d5a1319e48858115bad5acf0cdd904"
+        }
+      ]
+    }
+  ],
+  "official_revision": "a08b6fd522cfca5b2a5d63cb075073da944125c9"
+}
