@@ -92,3 +92,7 @@ Runtime reference: https://github.com/ggml-org/llama.cpp/pull/32766
 License: https://openmdw.ai/license/1-1/
 
 The mirror preserves OpenMDW-1.1 and both model cards as notices of origin. Quantization was performed by SuperBolt, not NVIDIA and not this repository. No weights were modified during mirroring. Source-lock and release manifests pin identities; publication receipts record uploaded asset sizes and GitHub digests.
+
+### Optional resumable range transport
+
+If the normal Hugging Face transfer is slow, scripts/download_dory2_ranges.py downloads exact 64 MiB HTTP ranges with bounded parallelism, validates Content-Range and final publisher SHA-256, and reuses completed range files on restart. It requires additional disk space for ranges plus reconstructed models. Run only one transport for these files at a time. Partial ranges are retried; no file is accepted solely by size.

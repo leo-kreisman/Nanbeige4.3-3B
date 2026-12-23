@@ -1,5 +1,5 @@
 """Publish verified Dory GGUF byte chunks to a dedicated GitHub release."""
-import hashlib,http.client,json,os,subprocess,urllib.request,urllib.parse,urllib.error
+import hashlib,http.client,json,os,subprocess,urllib.request,urllib.parse,urllib.error,concurrent.futures
 from pathlib import Path
 from huggingface_hub import hf_hub_download
 ROOT=Path(__file__).resolve().parents[1]
@@ -38,7 +38,11 @@ def upload(path):
  result=json.loads(body)
  if result.get('digest')!=digest:raise RuntimeError('Remote digest mismatch: '+path.name)
  existing[path.name]=result;print('UPLOADED '+path.name,flush=True)
+def upload_and_remove(part):
+ upload(part);part.unlink()
 manifest=dict(lock,files=[])
+pool=concurrent.futures.ThreadPoolExecutor(max_workers=4)
+pending=[]
 for entry in lock['files']:
  model=ROOT/'models/dory2'/entry['filename']
  if not model.exists() or model.stat().st_size!=entry['bytes'] or sha(model)!=entry['sha256']:raise RuntimeError('Download/verify model first: '+model.name)
@@ -50,8 +54,11 @@ for entry in lock['files']:
    if not data:break
    n+=1;part=out/(model.name+f'.part{n:03d}');part.write_bytes(data)
    item['parts'].append({'name':part.name,'bytes':len(data),'sha256':sha(part)})
-   upload(part);part.unlink()
+   pending.append(pool.submit(upload_and_remove,part))
+   if len(pending)>=4:pending.pop(0).result()
  manifest['files'].append(item)
+for future in pending:future.result()
+pool.shutdown()
 (ROOT/'configs/dory2/release-manifest.json').write_text(json.dumps(manifest,indent=2)+'\n')
 (out/'manifest.json').write_text(json.dumps(manifest,indent=2)+'\n')
 for name,source in [('reconstruct_dory2.py',ROOT/'scripts/reconstruct_dory2.py'),('MODEL-LICENSE.txt',ROOT/'configs/dory2/MODEL-LICENSE.txt'),('DORY2-GGUF.md',ROOT/'docs/DORY2-GGUF.md')]:

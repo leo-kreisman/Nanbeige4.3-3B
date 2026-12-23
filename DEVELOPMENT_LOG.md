@@ -101,3 +101,5 @@
 - **Failed Paths:** Initial model name needed confirmation. Official GGUF provides BF16 only; low-bit files are community conversions. Initial Xet transfer was slow and HTTP transfer was attempted. No claim of completed weight upload is made by this handoff.
 - **Final Solution:** Pin SuperBolt IQ4_XS, Q4_K_XL, Q5_K_XL and Q8_0 files, preserve OpenMDW-1.1 and origin cards, verify source/part/remote hashes, publish dedicated release assets. Document required Dory runtime, explicit loop count and last_loop cache, separate Nanbeige semantics, startup checks and external-memory integration gates.
 - **Unresolved:** Weight transfers/publication are still in progress at this documentation checkpoint. No Dory inference speed or M3 memory result has been measured. Complete upload receipts and verify remote release before declaring model delivery finished.
+
+Transfer follow-up: added a resumable HTTP range transport after serial per-file transfers remained slow. The helper checks exact range responses and final model hashes. Published documentation remains separate from the pending binary release.
